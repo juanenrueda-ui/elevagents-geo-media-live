@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://adnews.elevagents.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://adnews.elevagents.com/google-adds-ai-search-clicks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+<!-- LAUNCH_EDITIONS_START -->
+  <url>
+    <loc>https://adnews.elevagents.com/source-selection/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://adnews.elevagents.com/publishing-reliability/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://adnews.elevagents.com/geo-measurement/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+<!-- LAUNCH_EDITIONS_END -->
+</urlset>

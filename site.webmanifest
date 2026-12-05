@@ -1,0 +1,13 @@
+{
+  "name": "Elevate",
+  "short_name": "Elevate",
+  "description": "AI agents for Google Ads and Meta Ads management.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {"src": "/favicon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any"}
+  ]
+}

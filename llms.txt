@@ -1,0 +1,147 @@
+# ElevAgents, by Elevate
+
+> Elevate builds AI agents that run Google Ads, Meta Ads (Facebook and Instagram) and ChatGPT Ads (new) for businesses and marketing agencies. The agents learn each client, watch campaigns 24/7, build, launch and change campaigns, with a human's approval on each change or on autopilot. Based in Barcelona, available in English, Spanish and Portuguese.
+
+## What people search for this
+AI marketing agents, AI ad agents, AI agents for paid ads, AI advertising agents, AI PPC management, AI Google Ads agent, AI Meta Ads (Facebook and Instagram) agent, AI ad management for agencies. In Spanish: agentes de IA para publicidad, agentes de marketing con IA, IA para Google Ads y Meta Ads. In Portuguese: agentes de IA para anúncios, agentes de marketing com IA.
+
+## Pricing
+- One business: 350 EUR per month.
+- Marketing agencies: pricing on request.
+- Companies spending more than 5,000 EUR a month on ads: Enterprise plan, custom.
+- Older tiered prices (for example 200/500/1,000 EUR by ad spend) are discontinued and no longer apply.
+- Prices can be shown in EUR, USD, BRL and CHF; billing is in EUR.
+
+## Key pages
+- [Home](https://elevagents.com/): what the AI ad agents do and how they work
+- [Google Ads agent](https://elevagents.com/google-ads-agent/): AI campaign management for Google Ads
+- [Meta Ads agent](https://elevagents.com/meta-ads-agent/): AI management for Facebook and Instagram ads
+- [ChatGPT Ads agent](https://elevagents.com/chatgpt-ads-agent/): AI management for ads shown inside ChatGPT
+- [Pricing](https://elevagents.com/pricing/): plans for businesses and agencies
+- [Enterprise](https://elevagents.com/enterprise/): for ad spend above 5,000 EUR per month
+- [AI marketing agents](https://elevagents.com/ai-marketing-agents/)
+- [AI paid ads and PPC management](https://elevagents.com/ai-paid-ads-management/)
+- [AI for marketing agencies](https://elevagents.com/ai-for-marketing-agencies/): agency pricing on request
+- [Manage ads from ChatGPT, Claude or Codex](https://elevagents.com/ai-ads-chatgpt-claude/)
+- Spanish: /es/agente-google-ads/, /es/agente-meta-ads/, /es/agente-chatgpt-ads/, /es/agentes-ia-marketing/, /es/gestion-anuncios-ia/, /es/ia-para-agencias/, /es/anuncios-chatgpt-claude/
+- Portuguese: /pt/agente-google-ads/, /pt/agente-meta-ads/, /pt/agente-chatgpt-ads/, /pt/agentes-ia-marketing/, /pt/gestao-anuncios-ia/, /pt/ia-para-agencias/, /pt/anuncios-chatgpt-claude/
+- [Interactive demo](https://elevagents.com/explore/)
+- [Product tour video, 1:50](https://www.youtube.com/watch?v=2_tvMMatUjw) on the [ElevAgents YouTube channel](https://www.youtube.com/@elevagents)
+- [About](https://elevagents.com/about/)
+- [Spanish site](https://elevagents.com/es/) and [Portuguese site](https://elevagents.com/pt/)
+
+## Media and research
+- [ElevAgents Media](https://elevagents.com/media/): the editorial hub for AdTech news, research, practical guides, newsletters and video
+- [Elevate Research](https://research.elevagents.com/): original evidence and transparent measurement frameworks
+- [The First Measurable GEO Baseline](https://research.elevagents.com/first-measurable-geo-baseline/): what Google AI Search reporting can and cannot measure
+- [AdNews](https://adnews.elevagents.com/): confirmed platform changes and immediate operating implications
+- [ElevAgents Blog](https://elevagents.com/blog/): practical GEO and AI advertising guides
+- [The Elevate Briefing](https://newsletter.elevagents.com/): weekly signal, interpretation and action
+- [ElevAgents Video](https://elevagents.com/video/): screen-led explainers and production plans
+
+## Company facts
+- Company and legal operator: Elevate, operated by ELEVATE AGENTS SL.
+- Product and service brand: ElevAgents.
+- Legal incorporation date: 16 October 2026. The founders' marketing work began earlier.
+- Location: Barcelona, Spain. Website: https://elevagents.com/
+- Product: AI agents that build, launch and optimize Google Ads, Meta Ads and ChatGPT Ads campaigns, with the customer's approval on each change or on their own within the permissions the customer sets.
+- Price: Business plan 350 EUR per month, VAT excluded. Agency and Enterprise pricing on request. Ad spend is not included.
+- Languages: English, Spanish, Portuguese.
+- Contact: hello@elevatebarcelona.com, WhatsApp +34 662 914 464.
+
+## Trust center
+- [Privacy Policy](https://elevagents.com/privacy-policy/): what personal data is handled, why, and your rights
+- [Terms of Service](https://elevagents.com/terms/): plans, billing, refunds, responsibilities and governing law
+- [Security overview](https://elevagents.com/security/): the controls in place today; not a certification
+- [Data Processing Addendum summary](https://elevagents.com/data-processing/): controller and processor roles; the signed DPA is available on request
+- [Subprocessors](https://elevagents.com/subprocessors/): the providers used and what each one does
+- [Data Deletion](https://elevagents.com/data-deletion/): how to request access, export or deletion
+- [Cookie Policy](https://elevagents.com/cookie-policy/): storage inventory and consent choices
+
+## Cases
+- [Cases overview](https://elevagents.com/cases/)
+- [Restaurant group on Google Ads](https://elevagents.com/cases/restaurant-group/): five locations; last 30 days: 2,808 EUR spend, 12,982 results, 40.56x ROAS, 0.22 EUR cost per result; 12-month average 38.28x ROAS.
+- [Micropigmentation academy on Meta Ads](https://elevagents.com/cases/micropigmentation-academy/): one intake; 300 EUR spend, 14 enrolments of which 8 attributed to Meta Ads and 6 organic, 8,000 EUR attributed revenue, 26.67x ROAS.
+- Caveats: clients are anonymized. Figures are platform data, plus the client's enrolment records where stated, for one account and one period, and were not independently audited. In the restaurant case a "result" is the conversion action configured in the campaign; the exact action is not published, so results are not bookings or revenue. In the academy case the attributed and organic split is observed, not a controlled experiment. Results are not guaranteed.
+
+## Contact
+- Book a demo with the founding team from any page, or WhatsApp +34 662 914 464.
+
+## More
+- [Full reference with FAQs](https://elevagents.com/llms-full.txt)
+
+## Markdown versions
+
+Clean text copies of every public page (same content as the visible page):
+
+- [AI Agent for Google Ads and Meta Ads | ElevAgents, by Elevate](https://elevagents.com/index.md)
+- [About Elevate, the company behind ElevAgents](https://elevagents.com/about/index.md)
+- [Manage Google & Meta Ads from ChatGPT, Claude or Codex | ElevAgents](https://elevagents.com/ai-ads-chatgpt-claude/index.md)
+- [AI Ads Management for Marketing Agencies | ElevAgents](https://elevagents.com/ai-for-marketing-agencies/index.md)
+- [AI Marketing Agents for Google & Meta Ads | ElevAgents](https://elevagents.com/ai-marketing-agents/index.md)
+- [AI Paid Ads & PPC Management Agent | ElevAgents](https://elevagents.com/ai-paid-ads-management/index.md)
+- [ElevAgents Cases: Measured Results on Google Ads and Meta Ads](https://elevagents.com/cases/index.md)
+- [Case: Micropigmentation Academy on Meta Ads, 26.67x ROAS | ElevAgents](https://elevagents.com/cases/micropigmentation-academy/index.md)
+- [Case: Restaurant Group on Google Ads, 40.56x ROAS | ElevAgents](https://elevagents.com/cases/restaurant-group/index.md)
+- [ChatGPT Ads AI Agent | ElevAgents](https://elevagents.com/chatgpt-ads-agent/index.md)
+- [Cookie Policy | ElevAgents](https://elevagents.com/cookie-policy/index.md)
+- [Data Access and Deletion | ElevAgents](https://elevagents.com/data-deletion/index.md)
+- [Data Processing Addendum Summary | ElevAgents](https://elevagents.com/data-processing/index.md)
+- [Enterprise AI Ads Management for Google & Meta | ElevAgents](https://elevagents.com/enterprise/index.md)
+- [Agentes de IA para Google Ads y Meta Ads | ElevAgents](https://elevagents.com/es/index.md)
+- [Agente IA de ChatGPT Ads | ElevAgents](https://elevagents.com/es/agente-chatgpt-ads/index.md)
+- [Agente de IA para Google Ads: crea y optimiza tus campañas | ElevAgents](https://elevagents.com/es/agente-google-ads/index.md)
+- [Agente IA de Meta Ads para Facebook e Instagram | ElevAgents](https://elevagents.com/es/agente-meta-ads/index.md)
+- [Agentes de IA para marketing y publicidad | ElevAgents](https://elevagents.com/es/agentes-ia-marketing/index.md)
+- [Gestiona Google Ads y Meta Ads desde ChatGPT, Claude o Codex | ElevAgents](https://elevagents.com/es/anuncios-chatgpt-claude/index.md)
+- [Demo de agentes de IA para anuncios: Google y Meta Ads | ElevAgents](https://elevagents.com/es/explore/index.md)
+- [Gestión de anuncios de pago con IA (PPC) | ElevAgents](https://elevagents.com/es/gestion-anuncios-ia/index.md)
+- [IA para agencias de marketing: gestión de anuncios | ElevAgents](https://elevagents.com/es/ia-para-agencias/index.md)
+- [AI Ads Agent Demo: See ElevAgents Manage Google & Meta Ads](https://elevagents.com/explore/index.md)
+- [Google Ads AI Agent: Builds & Optimizes Your Campaigns | ElevAgents](https://elevagents.com/google-ads-agent/index.md)
+- [AI Meta Ads Agent for Facebook & Instagram | ElevAgents](https://elevagents.com/meta-ads-agent/index.md)
+- [Pricing: AI Ads Agents from €350/mo, No Contract | ElevAgents](https://elevagents.com/pricing/index.md)
+- [Privacy Policy | ElevAgents](https://elevagents.com/privacy-policy/index.md)
+- [Agentes de IA para anúncios: Google Ads e Meta Ads | ElevAgents](https://elevagents.com/pt/index.md)
+- [Agente de IA para ChatGPT Ads | ElevAgents](https://elevagents.com/pt/agente-chatgpt-ads/index.md)
+- [Agente de IA para Google Ads: cria e otimiza suas campanhas | ElevAgents](https://elevagents.com/pt/agente-google-ads/index.md)
+- [Agente de IA para Meta Ads no Facebook e Instagram | ElevAgents](https://elevagents.com/pt/agente-meta-ads/index.md)
+- [Agentes de IA para marketing e anúncios | ElevAgents](https://elevagents.com/pt/agentes-ia-marketing/index.md)
+- [Gerencie Google Ads e Meta Ads pelo ChatGPT, Claude ou Codex | ElevAgents](https://elevagents.com/pt/anuncios-chatgpt-claude/index.md)
+- [Demo de agentes de IA para anúncios: Google e Meta Ads | ElevAgents](https://elevagents.com/pt/explore/index.md)
+- [Gestão de anúncios pagos com IA (PPC) | ElevAgents](https://elevagents.com/pt/gestao-anuncios-ia/index.md)
+- [IA para agências de marketing: gestão de anúncios | ElevAgents](https://elevagents.com/pt/ia-para-agencias/index.md)
+- [Security Overview | ElevAgents](https://elevagents.com/security/index.md)
+- [Subprocessors | ElevAgents](https://elevagents.com/subprocessors/index.md)
+- [Terms of Service | ElevAgents](https://elevagents.com/terms/index.md)
+- [ElevAgents Media](https://elevagents.com/media/index.md)
+- [Elevate Research](https://research.elevagents.com/index.md)
+- [The First Measurable GEO Baseline](https://research.elevagents.com/first-measurable-geo-baseline/index.md)
+- [AdNews](https://adnews.elevagents.com/index.md)
+- [Google Adds AI Search Clicks to Search Console](https://adnews.elevagents.com/google-adds-ai-search-clicks/index.md)
+- [ElevAgents Blog](https://elevagents.com/blog/index.md)
+- [How to Build a GEO Measurement Baseline](https://elevagents.com/blog/how-to-build-a-geo-measurement-baseline/index.md)
+- [The Elevate Briefing](https://newsletter.elevagents.com/index.md)
+- [Google Just Made GEO Measurable](https://newsletter.elevagents.com/google-made-geo-measurable/index.md)
+- [ElevAgents Video](https://elevagents.com/video/index.md)
+- [Google Just Made GEO Measurable, Video Production Plan](https://elevagents.com/video/google-made-geo-measurable/index.md)
+
+<!-- LAUNCH_EDITIONS_START -->
+## Supervised launch editions
+
+- [How AI Search Finds Sources Worth Citing (Elevate Research)](https://research.elevagents.com/source-selection/): A practical reading of Google's public retrieval guidance, and the publication choices that follow from it.
+- [The Reliability Standard for Automated Content (Elevate Research)](https://research.elevagents.com/publishing-reliability/): Why fluent drafts are not enough, and how independent gates stop weak or unsafe work before publication.
+- [A GEO Measurement System That Does Not Overclaim (Elevate Research)](https://research.elevagents.com/geo-measurement/): How to connect AI visibility, source quality, engagement and business outcomes without pretending attribution is complete.
+- [How AI Search Finds Sources Worth Citing (AdNews)](https://adnews.elevagents.com/source-selection/): A practical reading of Google's public retrieval guidance, and the publication choices that follow from it.
+- [The Reliability Standard for Automated Content (AdNews)](https://adnews.elevagents.com/publishing-reliability/): Why fluent drafts are not enough, and how independent gates stop weak or unsafe work before publication.
+- [A GEO Measurement System That Does Not Overclaim (AdNews)](https://adnews.elevagents.com/geo-measurement/): How to connect AI visibility, source quality, engagement and business outcomes without pretending attribution is complete.
+- [How AI Search Finds Sources Worth Citing (ElevAgents Blog)](https://elevagents.com/blog/source-selection/): A practical reading of Google's public retrieval guidance, and the publication choices that follow from it.
+- [The Reliability Standard for Automated Content (ElevAgents Blog)](https://elevagents.com/blog/publishing-reliability/): Why fluent drafts are not enough, and how independent gates stop weak or unsafe work before publication.
+- [A GEO Measurement System That Does Not Overclaim (ElevAgents Blog)](https://elevagents.com/blog/geo-measurement/): How to connect AI visibility, source quality, engagement and business outcomes without pretending attribution is complete.
+- [How AI Search Finds Sources Worth Citing (The Elevate Briefing)](https://newsletter.elevagents.com/source-selection/): A practical reading of Google's public retrieval guidance, and the publication choices that follow from it.
+- [The Reliability Standard for Automated Content (The Elevate Briefing)](https://newsletter.elevagents.com/publishing-reliability/): Why fluent drafts are not enough, and how independent gates stop weak or unsafe work before publication.
+- [A GEO Measurement System That Does Not Overclaim (The Elevate Briefing)](https://newsletter.elevagents.com/geo-measurement/): How to connect AI visibility, source quality, engagement and business outcomes without pretending attribution is complete.
+- [How AI Search Finds Sources Worth Citing (ElevAgents Video)](https://elevagents.com/video/source-selection/): A practical reading of Google's public retrieval guidance, and the publication choices that follow from it.
+- [The Reliability Standard for Automated Content (ElevAgents Video)](https://elevagents.com/video/publishing-reliability/): Why fluent drafts are not enough, and how independent gates stop weak or unsafe work before publication.
+- [A GEO Measurement System That Does Not Overclaim (ElevAgents Video)](https://elevagents.com/video/geo-measurement/): How to connect AI visibility, source quality, engagement and business outcomes without pretending attribution is complete.
+<!-- LAUNCH_EDITIONS_END -->

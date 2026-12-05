@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://elevagents.com/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/about/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/ai-ads-chatgpt-claude/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-ads-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/anuncios-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/anuncios-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-ads-chatgpt-claude/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/ai-for-marketing-agencies/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-for-marketing-agencies/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/ia-para-agencias/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/ia-para-agencias/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-for-marketing-agencies/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/ai-marketing-agents/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-marketing-agents/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agentes-ia-marketing/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agentes-ia-marketing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-marketing-agents/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/ai-paid-ads-management/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-paid-ads-management/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/gestion-anuncios-ia/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/gestao-anuncios-ia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-paid-ads-management/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/cases/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/chatgpt-ads-agent/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/chatgpt-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-chatgpt-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-chatgpt-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/chatgpt-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/cookie-policy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/data-deletion/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/data-processing/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/enterprise/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/explore/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/explore/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/explore/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/explore/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/explore/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/google-ads-agent/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/google-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-google-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-google-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/google-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/meta-ads-agent/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/meta-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-meta-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-meta-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/meta-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pricing/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/privacy-policy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/security/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/subprocessors/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/terms/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/cases/micropigmentation-academy/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/cases/restaurant-group/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/agente-chatgpt-ads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/chatgpt-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-chatgpt-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-chatgpt-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/chatgpt-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/agente-google-ads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/google-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-google-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-google-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/google-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/agente-meta-ads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/meta-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-meta-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-meta-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/meta-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/agentes-ia-marketing/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-marketing-agents/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agentes-ia-marketing/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agentes-ia-marketing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-marketing-agents/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/anuncios-chatgpt-claude/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-ads-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/anuncios-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/anuncios-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-ads-chatgpt-claude/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/explore/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/explore/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/explore/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/explore/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/explore/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/gestion-anuncios-ia/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-paid-ads-management/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/gestion-anuncios-ia/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/gestao-anuncios-ia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-paid-ads-management/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/es/ia-para-agencias/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-for-marketing-agencies/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/ia-para-agencias/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/ia-para-agencias/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-for-marketing-agencies/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/agente-chatgpt-ads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/chatgpt-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-chatgpt-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-chatgpt-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/chatgpt-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/agente-google-ads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/google-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-google-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-google-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/google-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/agente-meta-ads/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/meta-ads-agent/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agente-meta-ads/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agente-meta-ads/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/meta-ads-agent/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/agentes-ia-marketing/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-marketing-agents/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/agentes-ia-marketing/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/agentes-ia-marketing/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-marketing-agents/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/anuncios-chatgpt-claude/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-ads-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/anuncios-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/anuncios-chatgpt-claude/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-ads-chatgpt-claude/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/explore/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/explore/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/explore/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/explore/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/explore/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/gestao-anuncios-ia/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-paid-ads-management/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/gestion-anuncios-ia/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/gestao-anuncios-ia/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-paid-ads-management/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/pt/ia-para-agencias/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elevagents.com/ai-for-marketing-agencies/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://elevagents.com/es/ia-para-agencias/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://elevagents.com/pt/ia-para-agencias/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elevagents.com/ai-for-marketing-agencies/" />
+  </url>
+  <url>
+    <loc>https://elevagents.com/media/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/blog/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/blog/how-to-build-a-geo-measurement-baseline/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/video/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/video/google-made-geo-measurable/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+<!-- LAUNCH_EDITIONS_START -->
+  <url>
+    <loc>https://elevagents.com/blog/source-selection/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/blog/publishing-reliability/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/blog/geo-measurement/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/video/source-selection/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/video/publishing-reliability/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://elevagents.com/video/geo-measurement/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+<!-- LAUNCH_EDITIONS_END -->
+</urlset>

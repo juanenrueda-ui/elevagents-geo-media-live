@@ -1,0 +1,78 @@
+/* Elevate cookie-consent banner · first-party, no external deps.
+   CSP-clean (external stylesheet, no inline styles). Dark theme to match the funnel. */
+#elv-consent, #elv-consent * { box-sizing: border-box; }
+#elv-consent {
+  position: fixed; inset: auto 0 0 0; z-index: 2147483000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #e7edf3;
+}
+#elv-consent .elv-c-bar {
+  max-width: 1080px; margin: 0 auto 16px; background: #0d141c;
+  border: 1px solid #243140; border-radius: 14px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.55);
+  padding: 18px 20px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap;
+}
+#elv-consent .elv-c-text { flex: 1 1 360px; font-size: 13.5px; line-height: 1.55; color: #c2cdd9; }
+#elv-consent .elv-c-text strong { color: #fff; }
+#elv-consent .elv-c-text a { color: #6db5ff; text-decoration: underline; }
+#elv-consent .elv-c-actions { display: flex; gap: 10px; flex: 0 0 auto; flex-wrap: wrap; }
+#elv-consent button {
+  font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer;
+  border-radius: 10px; min-height: 44px; padding: 11px 18px; border: 1px solid transparent; transition: .15s;
+}
+#elv-consent .elv-c-accept,
+#elv-consent .elv-c-reject { background: #e7edf3; color: #0d141c; border-color: #e7edf3; }
+#elv-consent .elv-c-accept:hover,
+#elv-consent .elv-c-reject:hover { background: #fff; border-color: #fff; }
+#elv-consent .elv-c-manage { background: transparent; color: #9fb0c0; border-color: #2f3e4e; }
+#elv-consent .elv-c-manage:hover { color: #fff; border-color: #45586b; }
+#elv-consent button:focus-visible, #elv-consent a:focus-visible { outline: 2px solid #6db5ff; outline-offset: 2px; }
+
+/* Preferences center (second layer) */
+#elv-consent .elv-c-modal-bg {
+  position: fixed; inset: 0; background: rgba(3,7,12,.72);
+  display: flex; align-items: center; justify-content: center; padding: 18px;
+}
+#elv-consent .elv-c-modal {
+  width: 100%; max-width: 560px; max-height: 88vh; overflow: auto;
+  background: #0d141c; border: 1px solid #243140; border-radius: 16px; padding: 24px;
+}
+#elv-consent .elv-c-modal h2 { margin: 0 0 6px; font-size: 19px; color: #fff; }
+#elv-consent .elv-c-modal p.intro { margin: 0 0 16px; font-size: 13px; color: #9fb0c0; line-height: 1.5; }
+#elv-consent .elv-c-cat {
+  border: 1px solid #1f2a36; border-radius: 12px; padding: 14px 16px; margin: 0 0 12px;
+  display: flex; gap: 14px; align-items: flex-start; justify-content: space-between;
+}
+#elv-consent .elv-c-cat h3 { margin: 0 0 4px; font-size: 14px; color: #fff; }
+#elv-consent .elv-c-cat p { margin: 0; font-size: 12.5px; color: #93a2b2; line-height: 1.45; }
+#elv-consent .elv-c-sw { flex: 0 0 auto; margin-top: 2px; }
+#elv-consent .elv-c-sw input { position: absolute; opacity: 0; width: 44px; height: 24px; cursor: pointer; }
+#elv-consent .elv-c-sw label {
+  display: inline-block; width: 44px; height: 24px; border-radius: 999px;
+  background: #2a3744; position: relative; cursor: pointer; transition: .15s;
+}
+#elv-consent .elv-c-sw label::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px;
+  border-radius: 50%; background: #cfd9e3; transition: .15s;
+}
+#elv-consent .elv-c-sw input:checked + label { background: #2f80ed; }
+#elv-consent .elv-c-sw input:checked + label::after { transform: translateX(20px); background: #fff; }
+#elv-consent .elv-c-sw input:disabled + label { opacity: .55; cursor: not-allowed; }
+#elv-consent .elv-c-sw input:focus-visible + label { outline: 2px solid #6db5ff; outline-offset: 2px; }
+#elv-consent .elv-c-modal-actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+#elv-consent .elv-c-modal-actions button { flex: 1 1 auto; }
+@media (max-width: 560px) {
+  #elv-consent .elv-c-bar { flex-direction: column; align-items: stretch; gap: 12px; margin: 0 10px 10px; padding: 14px 16px; }
+  /* flex-basis 360px is a WIDTH hint in row layout; in column layout it becomes
+     a phantom 360px HEIGHT that turned the bar into a screen-covering wall on
+     phones (found 2026-07-15: mobile visitors couldn't reach the claim form). */
+  #elv-consent .elv-c-text { flex: 0 0 auto; font-size: 12.5px; }
+  #elv-consent .elv-c-actions { display: grid; grid-template-columns: 1fr 1fr; }
+  #elv-consent .elv-c-actions button { padding: 10px 12px; }
+  #elv-consent .elv-c-manage { grid-column: 1 / -1; grid-row: 1; }
+  #elv-consent .elv-c-reject { grid-column: 1; grid-row: 2; }
+  #elv-consent .elv-c-accept { grid-column: 2; grid-row: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #elv-consent *, #elv-consent *::before, #elv-consent *::after { transition-duration: .001ms !important; }
+}

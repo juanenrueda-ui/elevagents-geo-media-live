@@ -1,0 +1,2647 @@
+# Elevate (ElevAgents)
+
+> Elevate builds AI agents that run Google Ads and Meta Ads (Facebook and Instagram) for businesses and marketing agencies. The agents learn each client, watch campaigns 24/7, build, launch and change campaigns, with a human's approval on each change or on autopilot. Based in Barcelona, available in English, Spanish and Portuguese.
+
+## ChatGPT Ads (new)
+
+ElevAgents also manages ChatGPT Ads, the new advertising placements inside ChatGPT, alongside Google Ads and Meta Ads. The same agent plans, builds and optimizes ChatGPT Ads campaigns, and every major change still waits for the customer's approval. ChatGPT Ads is included in the same plans: €350 a month per business, or agency pricing on request.
+
+- Spanish: ElevAgents también gestiona ChatGPT Ads (nuevo), junto con Google Ads y Meta Ads.
+- Portuguese: A ElevAgents também gerencia ChatGPT Ads (novo), junto com Google Ads e Meta Ads.
+
+## What people search for this
+AI marketing agents, AI ad agents, AI agents for paid ads, AI advertising agents, AI PPC management, AI Google Ads agent, AI Meta Ads (Facebook and Instagram) agent, AI ad management for agencies. In Spanish: agentes de IA para publicidad, agentes de marketing con IA, IA para Google Ads y Meta Ads. In Portuguese: agentes de IA para anúncios, agentes de marketing com IA.
+
+## Pricing
+- One business: 350 EUR per month.
+- Marketing agencies: pricing on request.
+- Companies spending more than 5,000 EUR a month on ads: Enterprise plan, custom.
+- Older tiered prices (for example 200/500/1,000 EUR by ad spend) are discontinued and no longer apply.
+- Prices can be shown in EUR, USD, BRL and CHF; billing is in EUR.
+
+## Key pages
+- [Home](https://elevagents.com/): what the AI ad agents do and how they work
+- [Google Ads agent](https://elevagents.com/google-ads-agent/): AI campaign management for Google Ads
+- [Meta Ads agent](https://elevagents.com/meta-ads-agent/): AI management for Facebook and Instagram ads
+- [ChatGPT Ads agent](https://elevagents.com/chatgpt-ads-agent/): AI management for ads shown inside ChatGPT
+- [Pricing](https://elevagents.com/pricing/): plans for businesses and agencies
+- [Enterprise](https://elevagents.com/enterprise/): for ad spend above 5,000 EUR per month
+- [AI marketing agents](https://elevagents.com/ai-marketing-agents/)
+- [AI paid ads and PPC management](https://elevagents.com/ai-paid-ads-management/)
+- [AI for marketing agencies](https://elevagents.com/ai-for-marketing-agencies/): agency pricing on request
+- [Manage ads from ChatGPT, Claude or Codex](https://elevagents.com/ai-ads-chatgpt-claude/)
+- Spanish: /es/agentes-ia-marketing/, /es/gestion-anuncios-ia/, /es/ia-para-agencias/, /es/anuncios-chatgpt-claude/
+- Portuguese: /pt/agentes-ia-marketing/, /pt/gestao-anuncios-ia/, /pt/ia-para-agencias/, /pt/anuncios-chatgpt-claude/
+- [Interactive demo](https://elevagents.com/explore/)
+- [Product tour video, 1:50](https://www.youtube.com/watch?v=2_tvMMatUjw) on the [ElevAgents YouTube channel](https://www.youtube.com/@elevagents)
+- [About](https://elevagents.com/about/)
+- [Spanish site](https://elevagents.com/es/) and [Portuguese site](https://elevagents.com/pt/)
+
+## Contact
+- Book a demo with the founding team from any page, or WhatsApp +34 662 914 464.
+
+## Frequently asked questions
+
+### Do I need marketing experience?
+No. The crew handles strategy, copy and optimization. You review what they plan to do and give the go. That is the whole job on your side.
+
+### How is my monthly fee calculated?
+A business pays €350 a month. Agency pricing is available on request.
+
+### Do you offer pricing for agencies?
+Yes. Agency pricing is available on request. Request a tailored quote.
+
+### How fast does it start?
+Connect your accounts and the crew is active the same day. No onboarding calls, no waiting for an account manager.
+
+### Is my ad spend included?
+Your ad budget stays in your own platform accounts. You choose how much control the crew has over it, from proposing changes you approve, to managing the spend for you.
+
+### What if it is not for me?
+You get a full refund within the first 7 days. No questions, no hoops. Cancel anytime after that.
+
+## How Elevate works
+1. Learn: the agent connects to Google Ads and Meta Ads and learns the business, goals and history.
+2. Observe: it monitors campaigns 24/7 and flags waste, budget pacing and creative fatigue.
+3. Recommend: it proposes concrete changes with the reason behind each one.
+4. Operate: changes are applied after a human approves them, or automatically on autopilot within the limits set.
+
+## Company facts
+- Company and legal operator: Elevate, operated by ELEVATE AGENTS SL.
+- Product and service brand: ElevAgents.
+- Legal incorporation date: 16 October 2026. The founders' marketing work began earlier.
+- Location: Barcelona, Spain. Website: https://elevagents.com/
+- Product: AI agents that build, launch and optimize Google Ads, Meta Ads and ChatGPT Ads campaigns, with the customer's approval on each change or on their own within the permissions the customer sets.
+- Price: Business plan 350 EUR per month, VAT excluded. Agency and Enterprise pricing on request. Ad spend is not included.
+- Languages: English, Spanish, Portuguese.
+- Contact: hello@elevatebarcelona.com, WhatsApp +34 662 914 464.
+
+## Trust center
+- [Privacy Policy](https://elevagents.com/privacy-policy/): what personal data is handled, why, and your rights
+- [Terms of Service](https://elevagents.com/terms/): plans, billing, refunds, responsibilities and governing law
+- [Security overview](https://elevagents.com/security/): the controls in place today; not a certification
+- [Data Processing Addendum summary](https://elevagents.com/data-processing/): controller and processor roles; the signed DPA is available on request
+- [Subprocessors](https://elevagents.com/subprocessors/): the providers used and what each one does
+- [Data Deletion](https://elevagents.com/data-deletion/): how to request access, export or deletion
+- [Cookie Policy](https://elevagents.com/cookie-policy/): storage inventory and consent choices
+
+## Cases
+- [Cases overview](https://elevagents.com/cases/)
+- [Restaurant group on Google Ads](https://elevagents.com/cases/restaurant-group/): five locations; last 30 days: 2,808 EUR spend, 12,982 results, 40.56x ROAS, 0.22 EUR cost per result; 12-month average 38.28x ROAS.
+- [Micropigmentation academy on Meta Ads](https://elevagents.com/cases/micropigmentation-academy/): one intake; 300 EUR spend, 14 enrolments of which 8 attributed to Meta Ads and 6 organic, 8,000 EUR attributed revenue, 26.67x ROAS.
+- Caveats: clients are anonymized. Figures are platform data, plus the client's enrolment records where stated, for one account and one period, and were not independently audited. In the restaurant case a "result" is the conversion action configured in the campaign; the exact action is not published, so results are not bookings or revenue. In the academy case the attributed and organic split is observed, not a controlled experiment. Results are not guaranteed.
+
+
+---
+# Full page content
+
+
+---
+
+# AI Agent for Google Ads and Meta Ads | ElevAgents, by Elevate
+
+> ElevAgents builds, launches and optimizes your Google Ads and Meta Ads campaigns. La Patrona works with your approval on each change, or on her own.
+
+Source: https://elevagents.com/
+
+Use them in
+
+# Your ads, on autopilot.
+
+Elevate's AI agents build, monitor and optimize your campaigns across Google Ads and Meta Ads. Approve every move, or let them run on autopilot.
+
+[Start from €350/mo](https://elevagents.com/pricing/)
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+WhatsApp
+
+One business: €350/mo · Agencies: pricing on request
+
+## Your agent for Google Ads, Meta Ads and ChatGPT Ads, new
+
+Google Ads
+
+Meta Ads
+
+ChatGPT AdsNew
+
+Built by people who worked at
+
+Google Ads
+
+Amazon
+
+Backed by people from
+
+ElevenLabs
+
+## Every client. Every agent. One place.
+
+See the status of every account, what needs attention, what is waiting for approval, and what is already done.
+
+Explore the interactive demo
+
+One agent La Patrona, on every channel
+
+Every channel Google Ads, Meta and ChatGPT Ads
+
+Same day From signup to live
+
+You choose Approve each move, or run on autopilot
+
+## You decide how each agent operates.
+
+The agent monitors activity and reports to your team. It makes no changes.
+
+- An alert appears
+- The report is updated
+- The team is notified
+
+Why Elevate
+
+## Stop guessing. Start elevating.
+
+An AI marketing crew, trained on what actually works. They run your campaigns end to end and optimize around the clock. You choose how much they do alone.
+
+### Doing it alone rarely works
+
+- ✕ You test one or two ideas and give up too soon
+- ✕ You cannot tell which metrics actually matter
+- ✕ You scale too fast, or too slow
+- ✕ Forgettable creative that gets scrolled past
+
+### Elevate works because it is built on what wins
+
+- ✓ Built by operators who ran 200+ client accounts
+- ✓ Runs Google and Meta together
+- ✓ Tests relentlessly and optimizes 24/7
+- ✓ A full crew for less than the cost of one hire
+
+The crew handles
+
+## A full ads team, on call.
+
+### Ad copy that converts
+
+Headlines tested in any language.
+
+### Campaign builds
+
+Search, PMax and Meta, built end to end.
+
+### Audience targeting
+
+Finds the audiences that buy.
+
+### Budget optimization
+
+Scales winners, cuts losers, 24/7.
+
+### Full reporting
+
+Clear reports on what ran and what it returned.
+
+### La Patrona commands
+
+Plans strategy, routes work, reports to you.
+
+The launch sequence
+
+## From signup to live, in under an hour.
+
+01
+
+#### Brief the commander
+
+Two minutes on your product, goals and budget. La Patrona uses it to plan your strategy.
+
+Mission goal
+
+Grow revenue
+
+More leads
+
+Brand awareness
+
+02
+
+#### Connect your accounts
+
+Two-click integrations. La Patrona reads your pixel, history and setup, then briefs the crew.
+
+Data sources
+
+🔗 Google Ads
+
+🔗 Meta Ads
+
+03
+
+#### Give the go
+
+Every major move comes to you first. Approve with one tap or ask for a change. The crew handles the rest, every day.
+
+Pending approval
+
+Pause 3 wasted keywords Go
+
+Shift budget to top ad Adjust
+
+#### Learns every client
+
+Studies each account's history and data to work the way that client needs.
+
+#### Angles that already work
+
+La Patrona reviews competitor ads in your market and keeps the hooks, formats and offers that perform, so your next creative starts with proof.
+
+#### Always watching, 24/7
+
+La Patrona checks every account day and night, keeps it on course toward your goals and catches anomalies early.
+
+#### You set the control
+
+Budget moves, pauses and removals can arrive as requests your team approves or rejects, or La Patrona can execute them on her own within the permissions you set.
+
+#### Budgets that follow results
+
+Spend moves in real time toward the campaigns hitting your CPA and ROAS targets, with every change logged and explained.
+
+#### All your clients in one place
+
+Connect every client's Google Ads and Meta Ads accounts in one space, each with its own agent, so nothing gets mixed up.
+
+Why this works
+
+## When doing it alone did not.
+
+Yourself
+
+An agency
+
+Elevate
+
+Monthly cost
+
+Your time
+
+€2,000 and up
+
+From €350
+
+Time to launch
+
+Weeks
+
+Weeks
+
+Same day
+
+Covers every channel
+
+No
+
+Sometimes
+
+Yes
+
+Works nights and weekends
+
+No
+
+No
+
+Always
+
+You stay in control
+
+Yes
+
+Rarely
+
+Always
+
+Results
+
+## Measured on real accounts.
+
+[Google Ads · Restaurant group 40.56x ROAS Last 30 days of the comparison, on €2,808 of spend](https://elevagents.com/cases/restaurant-group/) [Meta Ads · Micropigmentation academy 26.67x ROAS One intake: 8 of 14 enrolments attributed, on €300 of spend](https://elevagents.com/cases/micropigmentation-academy/)
+
+Anonymized clients. Results are specific to each account and are not guaranteed. [See the cases and how they were measured](https://elevagents.com/cases/)
+
+Pricing
+
+## One clear price for every business.
+
+€350 a month to manage one business. Agency pricing is available on request.
+
+One business
+
+For a single business and its ad accounts.
+
+€350
+
+management fee per month, VAT not included
+
+- ✓ Google and Meta Ads management
+- ✓ Campaign builds and optimization
+- ✓ Reporting and approval controls
+
+[Choose this plan](https://elevagents.com/pricing/#business)
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+WhatsApp
+
+Agency solution
+
+For agencies managing multiple client accounts.
+
+On request
+
+tailored to your agency
+
+- ✓ Multiple client accounts
+- ✓ A structure built around your agency
+
+[Request pricing](https://elevagents.com/pricing/#agency)
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+WhatsApp
+
+Spending more than €5,000 a month on ads? You move to our Enterprise plan, with a setup and price built around your account.
+
+[See Enterprise →](https://elevagents.com/enterprise/)
+
+## Questions, answered.
+
+Do I need marketing experience?
+
+No. The crew handles strategy, copy and optimization. You review what they plan to do and give the go. That is the whole job on your side.
+
+How is my monthly fee calculated?
+
+A business pays €350 a month. Agency pricing is available on request.
+
+Do you offer pricing for agencies?
+
+Yes. Agency pricing is available on request. Request a tailored quote.
+
+How fast does it start?
+
+Connect your accounts and the crew is active the same day. No onboarding calls, no waiting for an account manager.
+
+Is my ad spend included?
+
+Your ad budget stays in your own platform accounts. You choose how much control the crew has over it, from proposing changes you approve, to managing the spend for you.
+
+What if it is not for me?
+
+You get a full refund within the first 7 days. No questions, no hoops. Cancel anytime after that.
+
+## Where we would start
+
+- La Patrona reads each account's history and numbers first, so every recommendation fits how that client actually performs.
+- La Patrona reviews your competitors' ads and keeps the hooks, formats and offers that already work, so your next creative starts with proof.
+- Campaign performance turns into clear recommendations, and you decide what to improve and approve the next action.
+
+[Start from €350/mo](https://elevagents.com/pricing/)
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+WhatsApp
+
+Fees start at €350/mo. Agency pricing on request · VAT not included
+
+
+---
+
+# Google Ads AI Agent: Builds & Optimizes Your Campaigns | ElevAgents
+
+> Elevate's Google Ads AI agent builds, launches and optimizes your campaigns 24/7. Live in about an hour, with your approval or on autopilot. From €350/mo.
+
+Source: https://elevagents.com/google-ads-agent/
+
+La Patrona · AI Google Ads agent
+
+# The Google Ads AI agent that runs your campaigns. You choose how much she does alone.
+
+La Patrona is the ElevAgents AI agent that builds your Google Ads campaigns, writes the ads and watches spend around the clock. She can propose each change for your approval, or execute on her own within the permissions you set.
+
+[Start from €350/month](https://elevagents.com/pricing/)[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+VAT not included · 7-day money-back guarantee · cancel anytime
+
+What it is
+
+## What is a Google Ads AI agent?
+
+Running Google Ads well is repetitive, detailed work. Someone has to choose keywords, add negatives every week, write and test ad copy, check search terms, move budget toward what converts and spot problems before they burn money. Most small teams either do it in spare minutes, or pay an agency to do it.
+
+An AI Google Ads agent does that work for you. At ElevAgents, the agent is called La Patrona. She connects to your Google Ads account, learns your business, your offer and your goal, and then works on the account every day. The difference with most automation tools is control: you decide how much La Patrona does alone. In approval mode, every launch, budget change or new ad arrives as a clear recommendation you can approve, edit or reject.
+
+La Patrona keeps the overall plan across channels. If you also advertise on Facebook and Instagram, La Patrona runs those campaigns as well (see the [Meta Ads agent](https://elevagents.com/meta-ads-agent/)), so both channels follow the same goal and budget.
+
+How it works
+
+## How our agent to manage Google Ads works, in five steps.
+
+The setup takes about an hour. After that, the agent works every day and only interrupts you for decisions.
+
+### Connect your Google Ads account
+
+Sign in with Google and give the agent access to the account you want it to manage. Your budget and billing stay inside Google Ads.
+
+### Tell it about your business
+
+Share your website, your offer, where you sell and what a good result looks like: calls, bookings, leads or sales. The agent asks follow-up questions when something is unclear.
+
+### Get a full campaign proposal
+
+La Patrona prepares the campaign structure, keyword themes and match types, negative keywords, responsive search ads, budget and locations, explained in plain language.
+
+### Approve and go live
+
+Review the proposal, ask for changes in a message and approve. The campaign launches in your own account, usually within about an hour of connecting.
+
+### Daily monitoring and optimization
+
+The agent checks search terms, spend, conversions and ad performance every day, and sends you the next improvements to approve, with the reason behind each one.
+
+What the agent handles
+
+## Everything a Google Ads manager does, every day.
+
+These are the tasks La Patrona takes off your plate, with your approval at each meaningful step.
+
+01
+
+### Keyword research
+
+Finds the searches your customers use, groups them into themes and chooses match types that fit your budget.
+
+02
+
+### Negative keywords
+
+Reviews search terms and blocks irrelevant searches that waste spend, a task most accounts neglect.
+
+03
+
+### Ad copy and testing
+
+Writes headlines and descriptions in your tone and language, and rotates variations to learn what gets clicks.
+
+04
+
+### Budget and bids
+
+Moves budget toward campaigns that convert and recommends bid strategy changes when the data supports it.
+
+05
+
+### Conversion checks
+
+Flags missing or broken conversion tracking, because optimization is only as good as the signal behind it.
+
+06
+
+### Plain-language reports
+
+Explains what happened, what it changed and what it recommends next, without dashboards you need to decode.
+
+See it in action
+
+## What an approval looks like.
+
+La Patrona does the analysis and writes the recommendation. You decide with one tap, in the app, in ChatGPT or in Claude.
+
+La Patrona Google Ads agent · today, 09:12
+
+I reviewed last week's search terms for your Search campaign. Proposal:
+
+- Add 14 negative keywords for job-seeker and free-tool searches
+- Move €8/day from Brand to Services, where cost per lead is lower
+- Test two new headlines that mention same-week appointments
+
+Approve Edit Reject
+
+Illustrative example. Real recommendations depend on your account data.
+
+Compare your options
+
+## AI Google Ads agent vs. other AI ad tools vs. doing it yourself.
+
+Three ways to run Google Ads, and what each one means for your time, cost and control.
+
+|  | ElevAgents | Other AI ad tools | Do it yourself |
+| --- | --- | --- | --- |
+| Monthly cost | €350 fixed (agency pricing on request) | Varies by tool | No fee, but it costs your time |
+| Who makes the changes | La Patrona executes, with your approval on each change or on autopilot | Many suggest changes for you to apply | You |
+| Channels | Google Ads, Meta Ads and ChatGPT Ads, one agent | Often one channel, or a separate tool per channel | One platform at a time |
+| Time to launch | About an hour | Depends on the tool and setup | Depends on your experience |
+| Daily monitoring | Every day, including weekends | Alerts and dashboards you check | When you find time |
+| Decision history | Every change recorded with the reason | Varies by tool | Your own notes |
+| For agencies | A tailored plan, with approvals for each client | Varies by tool | Not applicable |
+| Expertise needed | None, decisions are explained in plain language | Varies by tool | Significant, Google Ads is complex |
+| Contract | Cancel anytime, 7-day money-back | Varies by tool | None |
+
+You choose
+
+## Automation with a clear approval step.
+
+ElevAgents reduces the work of managing ads without taking decisions away from you.
+
+- Your ad budget stays in your own Google Ads account.
+- You review every campaign before launch.
+- In approval mode, budget, keyword and copy changes arrive as proposals you approve, edit or reject.
+- Every recommendation comes with the reason behind it.
+- Ad spend is separate from the ElevAgents subscription.
+- Disconnect at any time, your campaigns stay in your account.
+
+What to expect
+
+## Realistic results, step by step.
+
+We don't promise magic numbers. Here is how a typical account evolves when the agent works on it every day.
+
+First day
+
+### A clean, reviewed launch
+
+A structured campaign with relevant keywords, negatives and tested ad copy goes live in your account after your approval.
+
+First month
+
+### Less waste, clearer data
+
+Weekly search-term cleanup removes irrelevant clicks, and conversion tracking gaps are flagged and fixed.
+
+Month three
+
+### Budget follows results
+
+With enough data, budget concentrates on the campaigns, keywords and ads that bring calls, leads or sales.
+
+Who it is for
+
+## Built for teams that need Google Ads done properly.
+
+An agent to manage Google Ads fits anyone who needs consistent execution, from a founder with one account to an agency running many.
+
+### Founders
+
+Go from campaign idea to a reviewed launch without becoming a Google Ads specialist.
+
+### Local businesses
+
+Get calls, bookings and enquiries from people searching nearby, while keeping control of spend.
+
+### Ecommerce
+
+Test campaigns and copy variations, and coordinate search with your Meta Ads and wider acquisition plan.
+
+### Marketing agencies
+
+Manage more client accounts, with approvals and reports for each one. [See the agency plan](https://elevagents.com/ai-for-marketing-agencies/).
+
+### Lean marketing teams
+
+Keep the daily optimization moving while your team focuses on strategy, creative and sales.
+
+### Enterprise
+
+Spending over €5,000 a month on ads? [Enterprise](https://elevagents.com/enterprise/) adds tailored setup and support.
+
+## Google Ads AI agent: frequently asked questions
+
+What is a Google Ads AI agent?
+
+A Google Ads AI agent is software that does the hands-on work of running Google Ads: researching keywords, structuring campaigns, writing headlines and descriptions, monitoring spend and recommending bid, budget and targeting changes. ElevAgents does this work continuously through its AI agent, La Patrona, with your approval on each change or on her own within the permissions you set.
+
+How long does it take to go live?
+
+Most accounts connect and receive a first campaign proposal in about an hour. The campaign goes live as soon as you review and approve it. Accounts with many existing campaigns may need longer for the initial audit.
+
+Does the agent change my campaigns without asking?
+
+No. The agent prepares launches, budget moves, new keywords, negative keywords and ad copy as proposals. Only if you allow it. You choose for each account: La Patrona can wait for your approval, in the app or by message, before anything that changes spend or what your customers see goes live, or execute on her own within the permissions you set.
+
+How is ElevAgents different from other AI ad tools?
+
+Many AI ad tools analyze accounts and suggest changes for you to apply. La Patrona also executes: she builds, launches and changes campaigns, with your approval on each change or on autopilot, across Google Ads, Meta Ads and ChatGPT Ads, and records the reason for every change. Agencies use her to run more client accounts; businesses use her to run their own.
+
+How much does the Google Ads agent cost?
+
+The Business plan is €350 per month (VAT excluded) for one connected business. Agency pricing is available on request. Your advertising budget is separate and is paid directly to Google from your own account. There is a 7-day money-back guarantee and you can cancel anytime.
+
+Do I keep ownership of my Google Ads account?
+
+Yes. The agent works inside your existing Google Ads account. Your account, campaigns, data and billing remain yours, and you can disconnect at any time.
+
+What types of Google Ads campaigns can it manage?
+
+The agent works on Search campaigns, with keyword themes, match types, negative keywords and responsive search ads, and helps plan Performance Max and other campaign types according to your goal and the assets you have.
+
+Can I talk to the agent in ChatGPT or Claude?
+
+Yes. Besides the ElevAgents app, you can ask about your campaigns and approve changes from ChatGPT, Claude or Codex. See the ChatGPT and Claude page for details.
+
+Can it also manage Meta Ads?
+
+Yes. La Patrona also runs Facebook and Instagram campaigns, and coordinates both channels so budget follows the results.
+
+Will an AI agent guarantee more sales?
+
+No tool can honestly guarantee results; they depend on your offer, website, market and budget. What the agent guarantees is consistency: every day it checks your account, removes waste it can find and brings you the next best change to approve.
+
+Case
+
+## A five-location restaurant group at 40.56x ROAS.
+
+In the last 30 days of the comparison, the account reported 12,982 results on €2,808 of spend. Anonymized client; results are specific to this account and are not guaranteed.
+
+[Read the restaurant group case](https://elevagents.com/cases/restaurant-group/)[All cases](https://elevagents.com/cases/)
+
+## Put an agent to manage Google Ads on your account.
+
+Connect your account, approve the first campaign and let La Patrona handle the daily work.
+
+[Compare plans](https://elevagents.com/pricing/)[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+[Meta Ads agent](https://elevagents.com/meta-ads-agent/)[AI paid ads management](https://elevagents.com/ai-paid-ads-management/)[AI for agencies](https://elevagents.com/ai-for-marketing-agencies/)[Run ads from ChatGPT or Claude](https://elevagents.com/ai-ads-chatgpt-claude/)[Watch the demo](https://elevagents.com/explore/)
+
+
+---
+
+# AI Meta Ads Agent for Facebook & Instagram | ElevAgents
+
+> Meet La Patrona, the ElevAgents AI agent for Meta Ads. She builds, launches and optimizes Facebook and Instagram campaigns, with your approval on each change or on her own.
+
+Source: https://elevagents.com/meta-ads-agent/
+
+La Patrona · Meta Ads
+
+# The Meta Ads AI agent that runs your Facebook and Instagram campaigns. You choose how much she does alone.
+
+La Patrona builds, launches and optimizes your Meta Ads campaigns, from audience ideas and ad copy to testing and budget changes. She can wait for your approval on each change, or execute on her own within the permissions you set.
+
+[Start from €350/month](https://elevagents.com/pricing/)[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+VAT not included · 7-day money-back guarantee · cancel anytime
+
+What the agent handles
+
+## Meta Ads execution from brief to optimization.
+
+La Patrona runs Facebook and Instagram for you and keeps them in line with your Google Ads, with your approval on each change or on her own.
+
+01
+
+### Campaign setup
+
+Turns your offer, goal and budget into a structured Meta campaign, launched with your approval or on autopilot.
+
+02
+
+### Audience and copy ideas
+
+Prepare targeting approaches, hooks, headlines and primary-text variations for testing.
+
+03
+
+### Ongoing optimization
+
+Monitors delivery, compares variations and makes or proposes changes to budget, audience or copy.
+
+You choose
+
+## Approval on each change, or autopilot.
+
+You decide how much La Patrona does alone, account by account.
+
+- Your advertising account and budget remain yours.
+- Approval mode: launches and changes arrive as proposals you approve, edit or reject.
+- Autopilot: she executes on her own, within the limits you set.
+- Facebook and Instagram execution stays coordinated.
+- Add Google Ads when you need a cross-channel plan.
+
+See it in action
+
+## What an approval looks like.
+
+La Patrona does the analysis and writes the recommendation. You decide with one tap, in the app, in ChatGPT or in Claude.
+
+La Patrona Meta Ads agent · today, 09:12
+
+I reviewed last week's results for your Advantage+ campaign. Proposal:
+
+- Pause 3 ad creatives whose frequency is above 4 and CTR is falling
+- Move €12/day from the cold audience to retargeting, where cost per purchase is lower
+- Test two new Reels hooks based on the best-performing competitor formats
+
+Approve Edit Reject
+
+Illustrative example. Real recommendations depend on your account data.
+
+A practical fit
+
+## For teams that need consistent paid-social execution.
+
+La Patrona helps founders, lean teams and agencies turn campaign ideas into structured, live campaigns.
+
+### For ecommerce
+
+Develop and test offer angles and ad variations while keeping your spend decisions visible.
+
+### For local businesses
+
+Build lead and booking campaigns for Facebook and Instagram around a clear business goal.
+
+### For lean teams
+
+Keep routine monitoring moving while your team focuses on product, sales and customer work.
+
+## Meta Ads agent questions.
+
+Does the Meta Ads agent cover Facebook and Instagram?
+
+Yes. Meta Ads campaigns can deliver across eligible Facebook and Instagram placements according to your campaign setup.
+
+Is advertising spend included?
+
+No. Your plan covers the Elevate platform, unlimited core analytics and automation for one connected ad account. Your Meta advertising budget remains separate in your own account.
+
+Can Google Ads be coordinated with Meta Ads?
+
+Yes. The agency plan covers Google Ads too, with pricing on request.
+
+Case
+
+## A micropigmentation academy at 26.67x ROAS.
+
+In one intake, 8 of 14 enrolments were attributed to Meta Ads on €300 of spend. Anonymized client; results are specific to this account and are not guaranteed.
+
+[Read the micropigmentation academy case](https://elevagents.com/cases/micropigmentation-academy/)[All cases](https://elevagents.com/cases/)
+
+## Put your Meta Ads work on autopilot.
+
+Run La Patrona on one channel, or on Google and Meta together.
+
+[Compare plans](https://elevagents.com/pricing/) Ask a question
+
+
+---
+
+# ChatGPT Ads AI Agent | ElevAgents
+
+> La Patrona, the ElevAgents AI agent for ChatGPT Ads, builds, launches and optimizes your campaigns in ChatGPT, with your approval on each change or on her own.
+
+Source: https://elevagents.com/chatgpt-ads-agent/
+
+La Patrona / ChatGPT Ads
+
+# La Patrona builds, launches and optimizes your ChatGPT Ads campaigns.
+
+La Patrona builds, launches and optimizes your ChatGPT Ads campaigns, from headlines and context hints to bids, budgets and testing. She can wait for your approval on each change, or execute on her own within the permissions you set.
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+WhatsApp
+
+What it is
+
+## What is a ChatGPT Ads agent?
+
+ChatGPT Ads are the sponsored placements OpenAI shows below ChatGPT answers, to people on the Free and Go plans. Each ad has a headline of up to 50 characters, a description of up to 100, an image and a landing page, and it is matched to the conversation through context hints rather than exact keywords.
+
+A ChatGPT Ads agent does the daily work of those campaigns: it writes ads that fit the format, sets the context hints, chooses the bidding, watches results and moves budget. At ElevAgents that agent is La Patrona, the same agent that runs your [Google Ads](https://elevagents.com/google-ads-agent/) and [Meta Ads](https://elevagents.com/meta-ads-agent/), so all three channels are planned together.
+
+How it works
+
+## Four steps to campaigns that keep improving.
+
+Quick setup, then daily work, with your approval or on autopilot.
+
+### Connect your ChatGPT Ads account
+
+Give the agent access to your account in OpenAI Ads Manager. Budget and billing stay with OpenAI.
+
+### Share your offer
+
+Your website, product and goal: sales, leads or bookings.
+
+### Approve it, or let her launch
+
+La Patrona prepares the campaign, ads, context hints and budget. You approve it, or she launches it herself.
+
+### Ongoing optimization
+
+She compares ads, watches delivery and spend, and makes or proposes the next change.
+
+What the agent handles
+
+## ChatGPT Ads execution from brief to optimization.
+
+The same agent that runs your Google Ads and Meta Ads.
+
+01
+
+### Campaign setup
+
+Turns your offer, goal and budget into a ChatGPT Ads campaign with the right objective: views, clicks or conversions.
+
+02
+
+### Ads that fit the format
+
+Headlines within 50 characters, descriptions within 100, and square or wide images, written to read naturally under an answer.
+
+03
+
+### Context hints
+
+Describes the conversations and topics where your offer is relevant, so the ads system can match it to the right questions.
+
+04
+
+### Bids and budget
+
+Sets bidding and pacing, and moves budget toward the ad groups that bring results.
+
+05
+
+### Measurement
+
+Works with the ChatGPT Ads pixel, Conversions API and UTM parameters, so results are measured, not guessed.
+
+06
+
+### One plan across channels
+
+Reads ChatGPT Ads next to your Google Ads and Meta Ads, so budget goes where it works best.
+
+You choose
+
+## Approval on each change, or autopilot.
+
+You decide how much La Patrona does alone, account by account.
+
+- Your ChatGPT Ads account and budget stay yours.
+- Approval mode: launches and changes arrive as proposals you approve, edit or reject.
+- Autopilot: she executes on her own, within the limits you set.
+- Every change is recorded with the reason it was made.
+- Google Ads and Meta Ads run from the same place.
+
+## ChatGPT Ads agent questions.
+
+Where do ChatGPT ads appear?
+
+Below ChatGPT answers, clearly labeled and separate from the answer, for users on the Free and Go plans. OpenAI says advertising does not influence the answers ChatGPT gives.
+
+Are ChatGPT Ads available in Spain and Brazil?
+
+Yes. OpenAI opened self-serve Ads Manager across 31 European markets, Spain included, in August 2026, and ChatGPT Ads was already live in Brazil before its October 2026 expansion to 89 countries.
+
+Does she change anything without my permission?
+
+Only if you allow it. In approval mode every launch and change arrives as a proposal. On autopilot she executes within the permissions you set for each account.
+
+Is advertising spend included?
+
+No. Your ChatGPT Ads budget stays in your own account with OpenAI.
+
+Can it run with Google Ads and Meta Ads?
+
+Yes. La Patrona runs all three channels from one place and plans the budget across them.
+
+## Put your ChatGPT Ads on autopilot.
+
+Run La Patrona on ChatGPT Ads alone, or with Google Ads and Meta Ads.
+
+[Compare plans](https://elevagents.com/pricing/)[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+[Google Ads agent](https://elevagents.com/google-ads-agent/)[Meta Ads agent](https://elevagents.com/meta-ads-agent/)[AI paid ads management](https://elevagents.com/ai-paid-ads-management/)[See the demo](https://elevagents.com/explore/)
+
+
+---
+
+# Agente IA de ChatGPT Ads | ElevAgents
+
+> La Patrona, la agente IA de ElevAgents para ChatGPT Ads, crea, lanza y optimiza tus campañas en ChatGPT. Tú decides: apruebas cada cambio o la dejas actuar sola.
+
+Source: https://elevagents.com/es/agente-chatgpt-ads/
+
+La Patrona / Agente IA de ChatGPT Ads
+
+# La agente IA de ChatGPT Ads que lleva tus campañas dentro de ChatGPT. Tú decides cuánto hace sola.
+
+La Patrona prepara, lanza y optimiza tus campañas de ChatGPT Ads: títulos, pistas de contexto, pujas, presupuesto y pruebas. Puede esperar tu aprobación en cada cambio o ejecutarlo ella sola, dentro de los permisos que tú definas.
+
+[Ver planes](https://elevagents.com/pricing/)[Reservar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+Qué es
+
+## ¿Qué es un agente IA de ChatGPT Ads?
+
+ChatGPT Ads son los anuncios patrocinados que OpenAI muestra debajo de las respuestas de ChatGPT a los usuarios de los planes Free y Go. Cada anuncio lleva un título de hasta 50 caracteres, una descripción de hasta 100, una imagen y una página de destino, y se asocia a la conversación mediante pistas de contexto, no con palabras clave exactas.
+
+Un agente IA de ChatGPT Ads hace el trabajo diario de esas campañas: escribe anuncios que encajan en el formato, define las pistas de contexto, elige la puja, vigila los resultados y mueve el presupuesto. En ElevAgents esa agente se llama La Patrona, la misma que lleva tu [Google Ads](https://elevagents.com/es/agente-google-ads/) y tu [Meta Ads](https://elevagents.com/es/agente-meta-ads/), así que los tres canales se planifican juntos.
+
+Cómo funciona
+
+## Cuatro pasos hasta campañas que mejoran solas.
+
+Configuración rápida y después trabajo diario, con tu aprobación o en piloto automático.
+
+### Conecta tu cuenta de ChatGPT Ads
+
+Da acceso a la agente a tu cuenta de OpenAI Ads Manager. Presupuesto y facturación siguen en OpenAI.
+
+### Cuéntale tu oferta
+
+Comparte tu web, tu producto y tu objetivo: ventas, leads o reservas.
+
+### Apruébala o deja que la lance
+
+La Patrona prepara campaña, anuncios, pistas de contexto y presupuesto. Tú la apruebas, o ella la lanza sola.
+
+### Optimización continua
+
+Compara anuncios, vigila entrega y gasto, y hace o te propone el siguiente cambio.
+
+Qué hace la agente
+
+## Ejecución de ChatGPT Ads de principio a fin.
+
+La misma agente que lleva tu Google Ads y tu Meta Ads.
+
+01
+
+### Configuración de campañas
+
+Convierte tu oferta, objetivo y presupuesto en una campaña de ChatGPT Ads con el objetivo adecuado: vistas, clics o conversiones.
+
+02
+
+### Anuncios a la medida del formato
+
+Títulos de hasta 50 caracteres, descripciones de hasta 100 e imágenes cuadradas o panorámicas, escritos para leerse con naturalidad bajo una respuesta.
+
+03
+
+### Pistas de contexto
+
+Describe las conversaciones y temas en los que tu oferta es relevante, para que el sistema de anuncios la muestre en las preguntas adecuadas.
+
+04
+
+### Pujas y presupuesto
+
+Ajusta pujas y ritmo de gasto, y mueve presupuesto hacia los grupos de anuncios que dan resultados.
+
+05
+
+### Medición
+
+Trabaja con el píxel de ChatGPT Ads, la Conversions API y parámetros UTM para medir resultados, no suponerlos.
+
+06
+
+### Un plan para todos los canales
+
+Lee ChatGPT Ads junto a tu Google Ads y tu Meta Ads, para que el presupuesto vaya donde mejor funciona.
+
+Tú decides
+
+## Aprobación en cada cambio o piloto automático.
+
+Tú decides cuánto hace La Patrona sola, cuenta por cuenta.
+
+- Tu cuenta de ChatGPT Ads y tu presupuesto siguen siendo tuyos.
+- Modo aprobación: lanzamientos y cambios llegan como propuestas que apruebas, editas o rechazas.
+- Piloto automático: ejecuta sola, dentro de los límites que tú fijas.
+- Cada cambio queda registrado con el motivo.
+- Google Ads y Meta Ads, desde el mismo lugar.
+
+## Agente de ChatGPT Ads: preguntas frecuentes.
+
+¿Dónde aparecen los anuncios de ChatGPT?
+
+Debajo de las respuestas de ChatGPT, señalados como anuncio y separados de la respuesta, para usuarios de los planes Free y Go. OpenAI afirma que la publicidad no influye en las respuestas de ChatGPT.
+
+¿ChatGPT Ads está disponible en España y Brasil?
+
+Sí. OpenAI abrió Ads Manager en autoservicio en 31 mercados europeos, España incluida, en agosto de 2026, y ChatGPT Ads ya funcionaba en Brasil antes de su ampliación a 89 países en octubre de 2026.
+
+¿Cambia algo sin mi permiso?
+
+Solo si tú lo permites. En modo aprobación, cada lanzamiento y cambio llega como propuesta. En piloto automático ejecuta dentro de los permisos que defines para cada cuenta.
+
+¿Está incluida la inversión publicitaria?
+
+No. Tu presupuesto de ChatGPT Ads sigue en tu propia cuenta de OpenAI.
+
+¿Puedo combinarlo con Google Ads y Meta Ads?
+
+Sí. La Patrona lleva los tres canales desde un mismo lugar y reparte el presupuesto entre ellos.
+
+## Pon tus ChatGPT Ads en piloto automático.
+
+Usa La Patrona solo en ChatGPT Ads o junto a Google Ads y Meta Ads.
+
+[Comparar planes](https://elevagents.com/pricing/)[Reservar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+[Agente de Google Ads](https://elevagents.com/es/agente-google-ads/)[Agente de Meta Ads](https://elevagents.com/es/agente-meta-ads/)[Gestión de anuncios con IA](https://elevagents.com/es/gestion-anuncios-ia/)[Ver la demo](https://elevagents.com/es/explore/)
+
+
+---
+
+# Agente de IA para ChatGPT Ads | ElevAgents
+
+> La Patrona, a agente de IA da ElevAgents para ChatGPT Ads, cria, lança e otimiza suas campanhas no ChatGPT. Você decide: aprova cada mudança ou deixa ela agir sozinha.
+
+Source: https://elevagents.com/pt/agente-chatgpt-ads/
+
+La Patrona / Agente de IA para ChatGPT Ads
+
+# A agente de IA de ChatGPT Ads que cuida das suas campanhas dentro do ChatGPT. Você decide quanto ela faz sozinha.
+
+La Patrona prepara, lança e otimiza suas campanhas de ChatGPT Ads: títulos, dicas de contexto, lances, orçamento e testes. Ela pode esperar sua aprovação em cada mudança ou executar sozinha, dentro das permissões que você define.
+
+[Ver planos](https://elevagents.com/pricing/)[Agendar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+O que é
+
+## O que é um agente de IA para ChatGPT Ads?
+
+ChatGPT Ads são os anúncios patrocinados que a OpenAI mostra abaixo das respostas do ChatGPT para usuários dos planos Free e Go. Cada anúncio tem um título de até 50 caracteres, uma descrição de até 100, uma imagem e uma página de destino, e é associado à conversa por dicas de contexto, não por palavras-chave exatas.
+
+Um agente de IA para ChatGPT Ads faz o trabalho diário dessas campanhas: escreve anúncios que cabem no formato, define as dicas de contexto, escolhe o lance, acompanha os resultados e move o orçamento. Na ElevAgents essa agente se chama La Patrona, a mesma que cuida do seu [Google Ads](https://elevagents.com/pt/agente-google-ads/) e do seu [Meta Ads](https://elevagents.com/pt/agente-meta-ads/), então os três canais são planejados juntos.
+
+Como funciona
+
+## Quatro passos até campanhas que melhoram sozinhas.
+
+Configuração rápida e depois trabalho diário, com sua aprovação ou no piloto automático.
+
+### Conecte sua conta de ChatGPT Ads
+
+Dê acesso à agente à sua conta no OpenAI Ads Manager. Orçamento e faturamento continuam na OpenAI.
+
+### Conte sua oferta
+
+Compartilhe seu site, produto e objetivo: vendas, leads ou agendamentos.
+
+### Aprove ou deixe ela lançar
+
+La Patrona prepara campanha, anúncios, dicas de contexto e orçamento. Você aprova, ou ela lança sozinha.
+
+### Otimização contínua
+
+Compara anúncios, acompanha entrega e gasto, e faz ou propõe a próxima mudança.
+
+O que a agente faz
+
+## Execução de ChatGPT Ads do início ao fim.
+
+A mesma agente que cuida do seu Google Ads e do seu Meta Ads.
+
+01
+
+### Configuração de campanhas
+
+Transforma sua oferta, objetivo e orçamento em uma campanha de ChatGPT Ads com o objetivo certo: visualizações, cliques ou conversões.
+
+02
+
+### Anúncios no formato certo
+
+Títulos de até 50 caracteres, descrições de até 100 e imagens quadradas ou panorâmicas, escritos para soar naturais abaixo de uma resposta.
+
+03
+
+### Dicas de contexto
+
+Descreve as conversas e os temas em que sua oferta é relevante, para que o sistema de anúncios a mostre nas perguntas certas.
+
+04
+
+### Lances e orçamento
+
+Ajusta lances e ritmo de gasto, e move orçamento para os grupos de anúncios que trazem resultado.
+
+05
+
+### Mensuração
+
+Trabalha com o pixel do ChatGPT Ads, a Conversions API e parâmetros UTM para medir resultados, não supor.
+
+06
+
+### Um plano para todos os canais
+
+Lê o ChatGPT Ads junto com seu Google Ads e seu Meta Ads, para o orçamento ir aonde funciona melhor.
+
+Você decide
+
+## Aprovação em cada mudança ou piloto automático.
+
+Você decide quanto La Patrona faz sozinha, conta por conta.
+
+- Sua conta de ChatGPT Ads e seu orçamento continuam seus.
+- Modo aprovação: lançamentos e mudanças chegam como propostas que você aprova, edita ou recusa.
+- Piloto automático: ela executa sozinha, dentro dos limites que você define.
+- Cada mudança fica registrada com o motivo.
+- Google Ads e Meta Ads no mesmo lugar.
+
+## Agente de ChatGPT Ads: perguntas frequentes.
+
+Onde aparecem os anúncios do ChatGPT?
+
+Abaixo das respostas do ChatGPT, identificados como anúncio e separados da resposta, para usuários dos planos Free e Go. A OpenAI afirma que a publicidade não influencia as respostas do ChatGPT.
+
+O ChatGPT Ads está disponível no Brasil e na Espanha?
+
+Sim. O ChatGPT Ads chegou ao Brasil antes da expansão para 89 países em outubro de 2026, e a OpenAI abriu o Ads Manager em autoatendimento em 31 mercados europeus, Espanha incluída, em agosto de 2026.
+
+Ela muda algo sem minha permissão?
+
+Só se você permitir. No modo aprovação, cada lançamento e mudança chega como proposta. No piloto automático ela executa dentro das permissões que você define para cada conta.
+
+O investimento em anúncios está incluído?
+
+Não. Seu orçamento de ChatGPT Ads continua na sua própria conta da OpenAI.
+
+Posso combinar com Google Ads e Meta Ads?
+
+Sim. La Patrona cuida dos três canais no mesmo lugar e distribui o orçamento entre eles.
+
+## Coloque seu ChatGPT Ads no piloto automático.
+
+Use La Patrona só no ChatGPT Ads ou junto com Google Ads e Meta Ads.
+
+[Comparar planos](https://elevagents.com/pricing/)[Agendar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+[Agente de Google Ads](https://elevagents.com/pt/agente-google-ads/)[Agente de Meta Ads](https://elevagents.com/pt/agente-meta-ads/)[Gestão de anúncios com IA](https://elevagents.com/pt/gestao-anuncios-ia/)[Ver a demo](https://elevagents.com/pt/explore/)
+
+
+---
+
+# Pricing: AI Ads Agents from €350/mo, No Contract | ElevAgents
+
+> Simple pricing for AI agents that run your Google Ads and Meta Ads. From €350/mo, live in about an hour, with your approval or on autopilot.
+
+Source: https://elevagents.com/pricing/
+
+Pricing
+
+# One service. A price that stays simple.
+
+€350 a month for one business. Agency pricing is available on request. Our [Google Ads AI agent](https://elevagents.com/google-ads-agent/) builds and optimizes campaigns with your approval.
+
+Monthly management fee All prices exclude VAT Ad investment is paid separately
+
+### One business
+
+For a single business and its ad accounts.
+
+€350 /month
+
+Included
+
+Google and Meta Ads management
+
+Campaign builds and optimization
+
+Performance reporting
+
+Approval controls for major changes
+
+[Choose business plan](https://buy.stripe.com/aFa14pbZJcHC9X00gxeEo0y)
+
+### Agency solution
+
+For agencies managing multiple client advertising accounts.
+
+On request
+
+Built around your agency
+
+Multiple client accounts
+
+Custom account and team structure
+
+Tailored approval workflows and guardrails
+
+Request pricing
+
+Spending more than €5,000 a month on ads? You move to our Enterprise plan, with a setup and price built around your account.
+
+[See Enterprise →](https://elevagents.com/enterprise/)
+
+The business plan is billed monthly. Agency pricing is available on request. VAT and advertising spend are not included.
+
+Included
+
+## The same service on both plans.
+
+Businesses and every agency client account get the full management service.
+
+| Features | Included in both plans |
+| --- | --- |
+| Google Ads and Meta Ads management |  |
+| Campaign builds and ongoing optimization |  |
+| Performance reporting |  |
+| Approval controls for major changes |  |
+| Support | 24/7 |
+
+Talk to us
+
+## Not sure which plan? We'll help you choose.
+
+Book a demo or message us and we'll set up the account structure and approvals around your business or agency.
+
+Account and team structure matched to your operation.
+
+Approval workflows and guardrails tailored to your needs.
+
+One clear proposal before you commit.
+
+## Questions, answered.
+
+Clear answers before you choose your plan.
+
+How is my monthly fee calculated?
+
+A business pays €350 a month. Agency pricing is available on request.
+
+What is included?
+
+Both plans include Google and Meta Ads management, campaign builds and ongoing optimization, performance reporting, approval controls and 24/7 support.
+
+Do you offer pricing for agencies?
+
+Yes. Agency pricing is available on request. Request a tailored quote.
+
+Is my advertising spend included?
+
+No. Your media budget is paid directly to Google, Meta or the relevant advertising platform and remains in your own accounts. Elevate's monthly management fee covers the services listed above.
+
+## Ready to put your advertising on a better system?
+
+View the plans
+
+Book a demo
+
+WhatsApp
+
+Choose your plan, or talk to us first.
+
+
+---
+
+# Enterprise AI Ads Management for Google & Meta | ElevAgents
+
+> Enterprise plan for companies spending over €5,000 a month on Google Ads and Meta Ads: multi-market campaigns, multi-market campaigns, approval workflows and coordinated AI specialists.
+
+Source: https://elevagents.com/enterprise/
+
+[Back to elevagents.com](https://elevagents.com/#pricing)
+
+€5,000+ monthly ad spend
+
+# Let's build the right enterprise setup.
+
+For companies investing more than €5,000 a month in Google and Meta Ads. We coordinate campaigns across teams, markets and approval workflows, with a setup and price built around your account.
+
+- A dedicated specialist alongside your AI agents
+- Multi-market and multi-account structure
+- Custom guardrails, approvals and reporting
+
+Elevate / Enterprise
+
+## Book an enterprise meeting
+
+Spending over €5,000 a month on ads? Leave your details and pick a time with the founding team.
+
+Prefer to choose a time first? [View the calendar](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+
+---
+
+# AI Ads Agent Demo: See ElevAgents Manage Google & Meta Ads
+
+> Try the interactive demo: watch AI agents diagnose performance, review creatives, track competitors, launch campaigns and optimize spend on Google Ads and Meta Ads.
+
+Source: https://elevagents.com/explore/
+
+# Discover how ElevAgents can help you.
+
+## Know what changed before opening Ads Manager.
+
+Your agents reconcile performance across accounts, explain the movements that matter, and surface the next decision instead of another dashboard to interpret.
+
+elevagents.com
+
+Open the full-screen demo
+
+## Where we would start
+
+- La Patrona reads each account's history and numbers first, so every recommendation fits how that client actually performs.
+- La Patrona reviews your competitors' ads and keeps the hooks, formats and offers that already work, so your next creative starts with proof.
+- Campaign performance turns into clear recommendations, and you decide what to improve and approve the next action.
+
+[Start from €350/mo](https://elevagents.com/pricing/)
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+WhatsApp
+
+Fees start at €350/mo. Agency pricing on request · VAT not included
+
+
+---
+
+# About Elevate, the company behind ElevAgents
+
+> ElevAgents, by Elevate (ELEVATE AGENTS SL, Barcelona), builds AI agents that run Google Ads and Meta Ads for businesses and agencies, with your approval on each change or on their own.
+
+Source: https://elevagents.com/about/
+
+About Elevate
+
+# We built the ads team we wished small businesses could hire.
+
+Elevate combines AI specialists for Google Ads and Meta Ads with a simple rule: the software can do the campaign work, but you remain in command of major decisions. Our [Google Ads AI agent](https://elevagents.com/google-ads-agent/) handles daily campaign work while you stay in control.
+
+[Explore the crew](https://elevagents.com/pricing/) hello@elevatebarcelona.com
+
+Our story
+
+## Built from years of hands-on marketing work.
+
+Elevate was founded by Juan Enrique Rueda and Federico Battiston after years running a marketing agency and working across more than 200 client accounts. They saw the same problem from the inside: every account needed disciplined daily execution, and there were never enough hours to give it to all of them.
+
+Elevate turns that operating experience into ElevAgents. Its AI agent, La Patrona, builds, launches and optimizes campaigns across Google Ads and Meta Ads. You decide how much she does alone: she can wait for your approval on each change, or execute on her own within the permissions you set for each account.
+
+How we work
+
+## Execution, visibility and customer approval.
+
+The product is organized around three principles.
+
+01
+
+### Your accounts stay yours
+
+Your ad spend remains in your own advertising accounts. The subscription and media budget are separate.
+
+02
+
+### You set the level of control
+
+Run La Patrona with your approval on every launch and change, or let her execute on her own within the permissions you set. Every change is recorded with the reason it was made.
+
+03
+
+### Specialists stay coordinated
+
+Use one channel or combine Google Ads and Meta Ads under one coordinated plan.
+
+Company information
+
+## Elevate is operated by ELEVATE AGENTS SL.
+
+ElevAgents is Elevate's product and service brand, and elevagents.com is its website.
+
+- Company: ELEVATE AGENTS SL, based in Barcelona, Spain
+- Legal incorporation: 16 October 2026. The founders' marketing work began earlier.
+- Service and brand: ElevAgents
+- What it does: AI agents that build, run and optimize Google Ads, Meta Ads and ChatGPT Ads (new), with your approval on each change or on their own
+- Price: €350 a month per business; agency pricing on request
+- Languages: English, Spanish and Portuguese
+- Website: elevagents.com
+- Email: hello@elevatebarcelona.com
+- Customer contact is also available through the WhatsApp and booking links on the website.
+
+## Meet your AI advertising crew.
+
+Start with Google Ads, Meta Ads or both channels together.
+
+[See pricing](https://elevagents.com/pricing/)[Enterprise](https://elevagents.com/enterprise/)
+
+
+---
+
+# ElevAgents Cases: Measured Results on Google Ads and Meta Ads
+
+> Anonymized ElevAgents cases with platform figures, method and caveats: a five-location restaurant group on Google Ads and a micropigmentation academy on Meta Ads.
+
+Source: https://elevagents.com/cases/
+
+Cases
+
+# Results measured on real accounts, with the method behind them.
+
+Two accounts, with the figures the platforms reported, what was done, and how to read the numbers.
+
+Anonymized clients · Results are specific to each account and are not guaranteed
+
+Google Ads
+
+### Restaurant group, five locations
+
+40.56x ROAS and 12,982 results on €2,808 of spend in the last 30 days, against a 12-month average of 38.28x.
+
+[Read the restaurant group case](https://elevagents.com/cases/restaurant-group/)
+
+Meta Ads
+
+### Micropigmentation academy
+
+8 of 14 enrolments attributed to Meta Ads on €300 of spend in one intake: €8,000 attributed revenue, 26.67x ROAS.
+
+[Read the micropigmentation academy case](https://elevagents.com/cases/micropigmentation-academy/)
+
+How to read them
+
+## What these cases are, and what they are not.
+
+Clients are anonymized and no client quotes are used. Figures are taken from the advertising platforms, and from the client’s own records where stated, for one account and one period. They were not independently audited.
+
+Each case defines its terms, including what counts as a result and how enrolments were attributed. Results depend on the account, market, offer and period, and are not a guarantee of similar outcomes.
+
+Last reviewed: 1 December 2026.
+
+[Google Ads AI agent](https://elevagents.com/google-ads-agent/)[Meta Ads AI agent](https://elevagents.com/meta-ads-agent/)[Pricing](https://elevagents.com/pricing/)
+
+## See what the agent would do on your account.
+
+Book a demo with the founding team, or look at the plans first.
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)[See pricing](https://elevagents.com/pricing/)
+
+
+---
+
+# Case: Restaurant Group on Google Ads, 40.56x ROAS | ElevAgents
+
+> Anonymized case: a five-location restaurant group on Google Ads. €2,808 spend, 12,982 results and 40.56x ROAS in the last 30 days, with the method and caveats.
+
+Source: https://elevagents.com/cases/restaurant-group/
+
+Case · Google Ads
+
+# A five-location restaurant group at 40.56x ROAS on Google Ads.
+
+An anonymized restaurant group with five locations. The account has been managed since February 2026, and the comparison below covers the period up to July 2026.
+
+Anonymized client · Results are specific to this account and are not guaranteed
+
+Last 30 days
+
+## What the account reported.
+
+Figures from the advertising platform for the last 30 days of the comparison period.
+
+### €2,808
+
+Ad spend
+
+### 1,704,406
+
+Impressions
+
+### 26,424
+
+Clicks
+
+### 12,982
+
+Results
+
+### 40.56x
+
+ROAS
+
+### €0.22
+
+Cost per result
+
+Comparison
+
+## Last 30 days against the 12-month average.
+
+|  | 12-month average | Last 30 days |
+| --- | --- | --- |
+| ROAS | 38.28x | 40.56x |
+| Click-through rate | 1.20% | 1.55% |
+| Cost per result | €0.22 | €0.22 |
+
+Method
+
+## What was done on the account.
+
+01
+
+### Budget moved by location demand
+
+Spend was shifted between the five locations according to the demand each one showed.
+
+02
+
+### Bids anchored to local CPC
+
+Bids were set against the cost per click observed in each local market.
+
+03
+
+### Search terms cleaned continuously
+
+Irrelevant search terms were removed on an ongoing basis.
+
+Methodology
+
+## How to read these figures.
+
+All figures are campaign-platform data from this one Google Ads account for the stated period. They were not independently audited.
+
+A “result” is the conversion action configured in the connected campaign. The exact conversion action is not published here, so results should not be read as bookings or as revenue.
+
+ROAS and cost per result are the values reported by the platform for that conversion action.
+
+The account work began in February 2026, before ELEVATE AGENTS SL was legally incorporated on 16 October 2026.
+
+The client is anonymized. Results are specific to this account, market and period, and are not a guarantee of similar outcomes.
+
+[All cases](https://elevagents.com/cases/)[Meta Ads case: micropigmentation academy](https://elevagents.com/cases/micropigmentation-academy/)[Google Ads AI agent](https://elevagents.com/google-ads-agent/)
+
+## See what the agent would do on your account.
+
+Book a demo with the founding team, or look at the plans first.
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)[See pricing](https://elevagents.com/pricing/)
+
+
+---
+
+# Case: Micropigmentation Academy on Meta Ads, 26.67x ROAS | ElevAgents
+
+> Anonymized case: a micropigmentation academy on Meta Ads. €300 spend, 8 enrolments attributed to Meta out of 14, €8,000 attributed revenue, with the method and caveats.
+
+Source: https://elevagents.com/cases/micropigmentation-academy/
+
+Case · Meta Ads
+
+# A micropigmentation academy at 26.67x ROAS on Meta Ads.
+
+An anonymized micropigmentation academy selling a course with a €1,000 ticket. The figures cover one full intake and sales cycle.
+
+Anonymized client · Results are specific to this account and are not guaranteed
+
+One intake
+
+## What the campaign reported.
+
+Platform and enrolment records for the campaign, over one intake.
+
+### €300
+
+Ad spend
+
+### 47,879
+
+Impressions
+
+### 732
+
+Clicks
+
+### 1.53%
+
+Click-through rate
+
+### €0.41
+
+Cost per click
+
+### €1,000
+
+Course ticket
+
+Enrolments
+
+## Attributed and organic, kept apart.
+
+|  | Value |
+| --- | --- |
+| Total enrolments | 14 |
+| Attributed to Meta Ads | 8 |
+| Organic | 6 |
+| Attributed revenue | €8,000 |
+| Cost per attributed enrolment | €37.50 |
+| ROAS on attributed revenue | 26.67x |
+
+Method
+
+## What was done on the account.
+
+01
+
+### Purchase-intent segmentation
+
+Audiences were segmented by signs of intent to buy the course.
+
+02
+
+### Enrolments checked against the organic baseline
+
+Enrolments were checked against the academy’s organic baseline, so organic enrolments were not counted as ad results.
+
+03
+
+### Spend tapered until the last seat
+
+Spend was reduced as seats filled, until the last seat was covered.
+
+Methodology
+
+## How to read these figures.
+
+Figures come from the advertising platform and the academy’s enrolment records for this one campaign and one intake. They were not independently audited.
+
+Of 14 enrolments, 8 were attributed to Meta Ads and 6 were counted as organic. Attributed revenue is 8 enrolments at the €1,000 ticket, and ROAS and cost per enrolment are calculated on those 8 only.
+
+This is the observed split between attributed and organic enrolments. It is not a controlled experiment, and it does not claim that the campaign caused more than the enrolments attributed to it.
+
+The client is anonymized. Results are specific to this account, offer and intake, and are not a guarantee of similar outcomes.
+
+[All cases](https://elevagents.com/cases/)[Google Ads case: restaurant group](https://elevagents.com/cases/restaurant-group/)[Meta Ads AI agent](https://elevagents.com/meta-ads-agent/)
+
+## See what the agent would do on your account.
+
+Book a demo with the founding team, or look at the plans first.
+
+[Book a demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)[See pricing](https://elevagents.com/pricing/)
+
+
+---
+
+# Privacy Policy | ElevAgents
+
+> How ELEVATE AGENTS SL, the company behind ElevAgents, collects, uses, shares and keeps personal data, and how to exercise your GDPR rights.
+
+Source: https://elevagents.com/privacy-policy/
+
+# Privacy Policy
+
+Last updated: 1 December 2026
+
+## Who is responsible
+
+ELEVATE AGENTS SL (“Elevate”, “we”) is the controller of the personal data described in this policy. Elevate is based in Barcelona, Spain, and operates the ElevAgents product and the website elevagents.com.
+
+For any privacy question or request, write to hello@elevatebarcelona.com.
+
+When a customer connects advertising accounts to ElevAgents, Elevate handles the personal data inside those accounts on the customer’s behalf, as described in the [Data Processing Addendum summary](https://elevagents.com/data-processing/).
+
+## What data we handle
+
+We handle the following categories of data.
+
+| Category | What it includes |
+| --- | --- |
+| Site events and request data | Pages viewed, buttons used, referring page and campaign parameters, device and browser information, and request data derived from a truncated IP address. |
+| Consent, language and display settings | Your cookie choices, the language you selected and the display currency you selected, stored in your browser. |
+| Booking details | The name and company you enter in the booking card. They are kept in your browser and included in the message you send if you continue to WhatsApp. |
+| Demo and speak-now requests | Your name and company, the language and page you were on, and the time and status of the request. The request is sent to our team by email so someone can join you. |
+| Checkout and billing data | Handled by Stripe: the contact, billing address and payment details you enter at checkout. We receive the subscription and billing records, not your full card number. |
+| Customer and account-integration data | Data a customer supplies so we can provide the service: advertising account identifiers, campaign, creative and performance data from connected accounts, and the instructions and approvals the customer gives. |
+| Support communications | Emails, WhatsApp messages and call details exchanged with our team. |
+
+To choose a display currency, pricing pages ask a country-lookup service (countries.dev) for the country of your connection, and page fonts are loaded from Google Fonts. Both receive your IP address as part of the request.
+
+## Why we use it and on what legal basis
+
+| Purpose | Legal basis |
+| --- | --- |
+| Answer a demo, booking or speak-now request you make, and prepare an offer | Steps taken at your request before entering into a contract |
+| Provide ElevAgents, manage the subscription and give support | Performance of the contract with the customer |
+| Keep the site and service secure, prevent abuse, and measure aggregate site performance without identifiers stored on your device | Our legitimate interest in running a secure and working service |
+| Durable analytics identifiers and marketing technologies such as the Meta Pixel | Your consent, which you can withdraw at any time |
+| Invoicing, tax, accounting and answering lawful requests from authorities | Compliance with legal obligations |
+
+## Who receives data
+
+We share data only with the providers needed for each purpose:
+
+- Lovable, for hosting, infrastructure and the connector gateway that delivers our team notifications.
+- Supabase, for database services.
+- Stripe, for payments and subscription billing.
+- Google, for Google Calendar bookings, Google Meet calls, Gmail notifications and web fonts.
+- Meta, for the Meta Pixel, only when you have given marketing consent.
+- WhatsApp (Meta), only when you choose to open a WhatsApp conversation with us.
+- countries.dev, for the country lookup used to choose a display currency on pricing pages.
+- Google and Meta advertising platforms, when a customer connects an advertising account to ElevAgents.
+
+The full list, with the purpose of each provider, is on the [Subprocessors](https://elevagents.com/subprocessors/) page. We do not sell personal data.
+
+## International transfers
+
+Some of these providers may process data outside the European Economic Area. Where that happens, the transfer relies on the safeguards the provider makes available for international transfers under applicable data protection law. You can ask us for more information about a specific provider at hello@elevatebarcelona.com.
+
+## How long we keep it
+
+We keep data only as long as the purpose requires:
+
+- Site events: for as long as they are useful for aggregate measurement, and in a form that does not identify you unless you gave analytics consent.
+- Browser settings (consent, language, currency, booking details): until you clear them or they expire, as listed in the [Cookie Policy](https://elevagents.com/cookie-policy/).
+- Demo and speak-now requests: while we follow up on the request and for as long as needed to show how it was handled.
+- Customer and account-integration data: for the duration of the subscription, then deleted or returned as the customer instructs.
+- Billing records: for the period required by tax and accounting law.
+- Support communications: while the matter is open and for as long as needed to handle follow-up questions or claims.
+
+## Your rights
+
+Under the GDPR you can ask for access to your data, correction, deletion, restriction of processing and a portable copy, and you can object to processing based on legitimate interest. Where processing is based on consent, you can withdraw it at any time through Cookie settings, without affecting earlier processing.
+
+To exercise a right, write to hello@elevatebarcelona.com. The [Data Deletion](https://elevagents.com/data-deletion/) page explains the steps. We answer within the time required by applicable law.
+
+You also have the right to lodge a complaint with the Spanish data protection authority, the Agencia Española de Protección de Datos ([aepd.es](https://www.aepd.es/)).
+
+Change your cookie choices
+
+Open the preferences panel to review or withdraw consent.
+
+## No sale of personal information
+
+We do not sell personal information. The “Do Not Sell or Share My Personal Information” link in the site footer is a global opt-out control: it rejects all optional categories at once and opens the preferences panel so you can see the result.
+
+## Automated processing
+
+ElevAgents makes advertising recommendations and can execute changes to a customer’s campaigns only within the permissions that customer sets. This automation concerns advertising accounts and campaigns. We do not make decisions about individuals based solely on automated processing that produce legal or similarly significant effects.
+
+## Changes to this policy
+
+We update this policy when our processing, providers or legal requirements change, and we change the date at the top when we do.
+
+
+---
+
+# Terms of Service | ElevAgents
+
+> Website and subscription terms for ElevAgents, operated by ELEVATE AGENTS SL: plans, billing, refunds, responsibilities and governing law.
+
+Source: https://elevagents.com/terms/
+
+# Terms of Service
+
+Last updated: 1 December 2026
+
+## Who we are
+
+These terms govern the use of elevagents.com and the ElevAgents service. ElevAgents is the product and service brand of Elevate, operated by ELEVATE AGENTS SL, based in Barcelona, Spain. Contact: hello@elevatebarcelona.com.
+
+By using the site or subscribing, you agree to these terms.
+
+## Eligibility and authority
+
+The service is intended for businesses and marketing agencies. You confirm that you can enter into this agreement for your organisation and that you are authorised to connect each advertising account you connect, including accounts you manage for clients.
+
+## What the service is
+
+ElevAgents is software-assisted advertising management for Google Ads, Meta Ads and ChatGPT Ads. Its AI agent prepares, launches and optimises campaigns, either with your approval on each change or on its own within the permissions you set.
+
+Advertising results depend on many factors outside our control. We do not guarantee any level of results, revenue or return. Published [cases](https://elevagents.com/cases/) describe specific accounts and are not a promise of similar outcomes.
+
+## Your responsibilities
+
+You remain responsible for:
+
+- the lawfulness and accuracy of your creatives, offers, audiences and advertising claims;
+- the permissions you grant on each connected account and the budgets you set;
+- compliance with the policies of each advertising platform you use;
+- keeping your account access secure and telling us about any unauthorised use.
+
+## Plans, billing and refunds
+
+- Business: €350 per month for one business.
+- Agency and Enterprise: pricing on request.
+- Prices exclude VAT. Advertising spend is not included and is paid by you directly to the advertising platforms.
+- Subscriptions are billed on a recurring monthly basis through Stripe until cancelled.
+- You can cancel at any time. Cancellation stops future renewals.
+- You can request a full refund within the first 7 days.
+
+## Ownership
+
+Your advertising accounts, and the data in them, remain yours. Elevate owns the ElevAgents software, the site and their materials. These terms give you a right to use the service during your subscription and do not transfer ownership of the software.
+
+## Acceptable use
+
+You agree not to:
+
+- use the service for unlawful, deceptive or infringing advertising;
+- attempt to access accounts, data or systems you are not authorised to use;
+- interfere with, overload, copy or reverse engineer the service;
+- resell the service without our written agreement.
+
+## Third-party platforms
+
+The service depends on platforms we do not control, including Google, Meta, OpenAI and Stripe. Those platforms can change their features, policies, availability or pricing, and can suspend accounts under their own rules. We are not responsible for their actions, and a change on their side may change what the service can do.
+
+## Confidentiality
+
+Each party keeps the other’s non-public business information confidential and uses it only to perform this agreement. Personal data is handled as described in the [Privacy Policy](https://elevagents.com/privacy-policy/) and the [Data Processing Addendum summary](https://elevagents.com/data-processing/).
+
+## Suspension
+
+We may suspend access, with reasonable notice where possible, if fees are unpaid, if these terms are breached, or if continued use creates a security or legal risk.
+
+## Disclaimers, liability and indemnity
+
+The service is provided as available. To the maximum extent permitted by applicable law, we exclude implied warranties and our liability is limited. Nothing in these terms limits liability that cannot be limited by law.
+
+You will indemnify Elevate against third-party claims arising from your advertising content, your connected accounts or your breach of these terms.
+
+## Changes and severability
+
+We may update these terms and will change the date at the top when we do. If a provision is found unenforceable, the rest of the terms remain in effect.
+
+## Governing law
+
+These terms are governed by Spanish law, and the courts of Barcelona have jurisdiction. If you are a consumer, the mandatory rights and courts provided by the law of your country of residence are preserved.
+
+
+---
+
+# Security Overview | ElevAgents
+
+> A factual overview of how ElevAgents protects customer accounts and data: permissions, approvals, payments, secrets and how to report an issue.
+
+Source: https://elevagents.com/security/
+
+# Security overview
+
+Last reviewed: 1 December 2026
+
+## What this page is
+
+This page describes the controls that are in place today. It is a factual overview, not a certification, and we do not claim a certification or audit on this page.
+
+## You control access
+
+- You decide which advertising accounts are connected and which permissions the agent has on each one.
+- You can disconnect an account at any time.
+- Your advertising spend stays in your own advertising platform accounts. The subscription and the media budget are separate.
+
+## Approval or authorised autopilot
+
+The agent can wait for your approval on each launch and change, or execute on its own within the permissions you have authorised. Every change is recorded with the reason it was made.
+
+## Payments
+
+Payments are handled by Stripe. Card details are entered on Stripe’s checkout and are not stored on our systems.
+
+## Application and infrastructure
+
+- Server-side secrets are held as environment variables and are not exposed to the browser.
+- Request records such as speak-now requests are stored in a database table with row-level security enabled, and are read and written only by server code using a service role.
+- Traffic to the site is served over HTTPS.
+- Hosting, database and payment infrastructure is managed by the providers listed on the [Subprocessors](https://elevagents.com/subprocessors/) page.
+
+## Analytics and consent
+
+Durable analytics identifiers and marketing technologies are activated only after you allow the relevant category. Details are in the [Cookie Policy](https://elevagents.com/cookie-policy/).
+
+## Report an incident or vulnerability
+
+To report a security incident or to disclose a vulnerability responsibly, write to hello@elevatebarcelona.com. Please include enough detail for us to reproduce the issue and give us reasonable time to investigate before making it public.
+
+
+---
+
+# Data Processing Addendum Summary | ElevAgents
+
+> Summary of the ElevAgents Data Processing Addendum: roles, instructions, security, subprocessors, deletion and how to request the signed DPA.
+
+Source: https://elevagents.com/data-processing/
+
+# Data processing
+
+Last updated: 1 December 2026
+
+## About this summary
+
+This page summarises how ELEVATE AGENTS SL processes personal data on behalf of customers. It is a summary for information. It is not itself a signed agreement.
+
+Need the signed DPA?
+
+Write to us and we will send the Data Processing Addendum for signature.
+
+Request the signed DPA at hello@elevatebarcelona.com
+
+## Roles
+
+For the personal data contained in a customer’s connected advertising accounts, the customer is the controller and Elevate is the processor. For site visitors, sales contacts and billing, Elevate is the controller, as described in the [Privacy Policy](https://elevagents.com/privacy-policy/).
+
+## Documented instructions
+
+Elevate processes customer personal data only to provide the service and on the customer’s documented instructions, which include the permissions and approvals the customer sets in the product.
+
+## Confidentiality
+
+People authorised to process customer personal data are bound by confidentiality.
+
+## Security measures
+
+Elevate applies the measures described in the [Security overview](https://elevagents.com/security/).
+
+## Subprocessors
+
+Elevate uses the providers listed on the [Subprocessors](https://elevagents.com/subprocessors/) page and remains responsible for the processing they carry out on its behalf.
+
+## Assistance with rights and incidents
+
+Elevate assists the customer in responding to requests from individuals and informs the customer without undue delay after becoming aware of a personal data breach affecting customer personal data.
+
+## Deletion or return
+
+When the service ends, Elevate deletes or returns customer personal data as the customer instructs, except where the law requires it to be kept. See [Data Deletion](https://elevagents.com/data-deletion/).
+
+## Audit information
+
+On request, Elevate provides the information reasonably needed to show compliance with these obligations.
+
+## International transfers
+
+Where a subprocessor processes customer personal data outside the European Economic Area, the transfer relies on the safeguards that provider makes available for international transfers under applicable data protection law.
+
+
+---
+
+# Subprocessors | ElevAgents
+
+> The providers ElevAgents uses to run its site and service, what each one does, and which ones are only involved when you choose them.
+
+Source: https://elevagents.com/subprocessors/
+
+# Subprocessors
+
+Last updated: 1 December 2026
+
+## Core providers
+
+These providers process data for Elevate to run the site and the service.
+
+| Provider | Purpose | Data category | Location |
+| --- | --- | --- | --- |
+| Lovable | Hosting and infrastructure for the site and its server code; connector gateway that delivers team notifications | Site requests; demo and speak-now request details | Varies by service and customer configuration |
+| Supabase | Database services | Demo and speak-now request records | Varies by service and customer configuration |
+| Stripe | Payments and subscription billing | Checkout and billing data | Varies by service and customer configuration |
+| Google | Google Calendar bookings, Google Meet calls, Gmail notifications to our team, and web fonts | Booking and request details; email communications; IP address for font requests | Varies by service and customer configuration |
+| countries.dev | Country lookup used to choose a display currency on pricing pages | IP address of the request | Varies by service and customer configuration |
+
+## Only when you choose them
+
+These providers are involved only after an action you take.
+
+| Provider | When | Data category | Location |
+| --- | --- | --- | --- |
+| Meta (Meta Pixel) | Only when you have given marketing consent | Advertising visit and conversion events | Varies by service and customer configuration |
+| WhatsApp (Meta) | Only when you open a WhatsApp conversation with us | Your phone number and the messages you send | Varies by service and customer configuration |
+
+## Connected advertising platforms
+
+When a customer connects an advertising account, the advertising platforms (Google Ads and Meta Ads) process the data in that account under their own relationship with the customer and their own terms. They are not subprocessors of Elevate for that data.
+
+## Changes to this list
+
+We update this page when a provider is added or replaced. Questions: hello@elevatebarcelona.com.
+
+
+---
+
+# Data Access and Deletion | ElevAgents
+
+> How to request access, correction, export, disconnection or deletion of your data at ElevAgents, and how to clear site data in your browser.
+
+Source: https://elevagents.com/data-deletion/
+
+# Data deletion
+
+Last updated: 1 December 2026
+
+## How to make a request
+
+Write to hello@elevatebarcelona.com and tell us what you need: access to your data, a correction, an export, disconnection of an advertising account, or deletion. Say whether you are a site visitor, a sales contact or a customer, so we can find the right records.
+
+We respond within the time required by applicable law.
+
+## Identity verification
+
+To protect your data we may ask you to confirm your identity, for example by replying from the email address linked to your account or by confirming details of your subscription. For customer accounts we may need confirmation from an authorised contact.
+
+## Disconnecting an advertising account
+
+Customers can disconnect a connected advertising account at any time. You can also remove our access from the advertising platform’s own access settings. Your advertising account and its data remain with you.
+
+## What we may need to keep
+
+After a deletion request we may keep limited records where the law requires it or where they are needed for security, for example billing records required by tax and accounting law and records needed to prevent abuse or handle legal claims.
+
+## Clear site data immediately
+
+You can clear what this site stores in your browser at any time, without contacting us:
+
+- Use Cookie settings to reject or withdraw optional categories.
+- Clear cookies and site data for elevagents.com in your browser settings. This removes your consent record, language and currency choices, saved booking details and any analytics identifiers.
+
+Change your cookie choices
+
+Open the preferences panel to review or withdraw consent.
+
+More detail is in the [Privacy Policy](https://elevagents.com/privacy-policy/) and the [Cookie Policy](https://elevagents.com/cookie-policy/).
+
+
+---
+
+# Cookie Policy | ElevAgents
+
+> How ElevAgents uses necessary, analytics and marketing cookies, including how to change or withdraw consent.
+
+Source: https://elevagents.com/cookie-policy/
+
+# Cookie Policy
+
+Last updated: 1 December 2026
+
+## What cookies are
+
+Cookies are small files stored by a website in your browser. Similar technologies, including local and session storage, can remember a preference or help measure how a page is used.
+
+ElevAgents applies a strict opt-in model worldwide. Necessary storage is used to remember choices and provide requested functions. Analytics identifiers and advertising technologies are activated only after you allow the relevant category.
+
+## Who controls this site
+
+Elevate is a service of ELEVATE AGENTS SL. Questions about this policy or privacy can be sent to hello@elevatebarcelona.com.
+
+## What we use
+
+The inventory below covers storage used on the public marketing pages. Durations are maximum or typical periods and can be shorter if you withdraw consent or clear browser data.
+
+| Name | Provider | Category | Purpose | Duration |
+| --- | --- | --- | --- | --- |
+| cookie_consent | ElevAgents | Necessary | Records the categories you accepted or rejected, the method and the policy version. | 1 year |
+| elv_lang (local storage) | ElevAgents | Necessary / requested preference | Remembers the language you selected. | Until cleared |
+| elv_currency (local storage) | ElevAgents | Necessary / requested preference | Remembers the display currency you selected. | Until cleared |
+| elv.demo.details (local storage) | ElevAgents | Necessary / requested function | Keeps the name and company you entered in the booking card so you do not retype them. | 30 days |
+| elv_vid, elv_acq (local storage) | ElevAgents | Analytics | Measures returning visits and preserves first-touch campaign attribution after analytics consent. | Until cleared |
+| elv_sess, elv_started (session storage) | ElevAgents | Analytics | Groups page activity into a browser session after analytics consent. | Browser session |
+| _fbp, _fbc | Meta | Marketing | Measures advertising visits and conversions when marketing consent is granted. | Typically up to 3 months |
+
+On small screens, scroll the table horizontally to view every column.
+
+Before analytics consent, the site may send storage-free, first-party aggregate performance events with identifiers that exist only in page memory. That mode does not read or write analytics cookies, local storage or session storage.
+
+## Your choices
+
+You can accept all, reject all or select functional, analytics and marketing categories separately. Rejecting optional cookies does not prevent you from viewing plans, booking a demo or choosing a plan.
+
+Want to change your choice?
+
+Open the preferences panel, update the categories and save. Your latest choice replaces the previous one.
+
+You can also delete or block cookies in your browser settings. Deleting the consent record causes the banner to appear again.
+
+## Third-party providers
+
+When marketing consent is granted, the Meta Pixel may be loaded by Meta Platforms Ireland Limited and related entities. See [Meta's Privacy Policy](https://www.facebook.com/privacy/policy/) for details about its processing and international transfer safeguards.
+
+The public marketing site also links to services such as Google Calendar and WhatsApp. Those providers apply their own policies after you choose to follow the external link.
+
+## Related policies
+
+This policy works together with our [Privacy Policy](https://elevagents.com/privacy-policy/), [Terms of Service](https://elevagents.com/terms/), [Security overview](https://elevagents.com/security/) and [Data Deletion](https://elevagents.com/data-deletion/) page.
+
+## Policy updates
+
+We review this inventory when purposes, providers or storage technologies change. If a change affects the choice you made, we will update the consent-policy version and ask again.
+
+
+---
+
+# Agente de IA para Google Ads: crea y optimiza tus campañas | ElevAgents
+
+> El agente de IA para Google Ads de Elevate crea, lanza y optimiza tus campañas 24/7. Listo en aproximadamente una hora, tú apruebas cada cambio. Desde 350 €/mes.
+
+Source: https://elevagents.com/es/agente-google-ads/
+
+La Patrona · Agente IA de Google Ads
+
+# El agente de IA para Google Ads que gestiona tus campañas. Tú decides: apruebas cada cambio o la dejas actuar sola.
+
+La Patrona es la agente de IA de ElevAgents que crea tus campañas de Google Ads, escribe los anuncios y vigila el gasto día y noche. Propone mejoras y tú apruebas cada cambio antes de que se publique.
+
+[Empieza desde 350 €/mes](https://elevagents.com/pricing/)[Reservar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+IVA no incluido · garantía de devolución de 7 días · cancela cuando quieras
+
+Qué es
+
+## ¿Qué es un agente de IA para Google Ads?
+
+Gestionar bien Google Ads es un trabajo repetitivo y minucioso. Hay que elegir palabras clave, añadir negativas cada semana, escribir y probar anuncios, revisar términos de búsqueda, mover presupuesto hacia lo que convierte y detectar problemas antes de que quemen dinero. La mayoría de equipos pequeños lo hace en ratos libres o paga a una agencia.
+
+Un agente IA de Google Ads hace ese trabajo por ti. En ElevAgents se llama La Patrona. Se conecta a tu cuenta, aprende tu negocio, tu oferta y tu objetivo, y trabaja en la cuenta cada día. La diferencia con otras herramientas de automatización es el control: tú decides cuánto hace La Patrona sola. Cada lanzamiento, cambio de presupuesto o anuncio nuevo llega como una recomendación clara que puedes aprobar, editar o rechazar.
+
+La Patrona mantiene el plan general entre canales. Si también anuncias en Facebook e Instagram, La Patrona también se ocupa de ellos (ver el [agente de Meta Ads](https://elevagents.com/es/agente-meta-ads/)) para que ambos canales sigan el mismo objetivo y presupuesto. Somos un equipo de Barcelona y el agente trabaja en español, inglés y portugués.
+
+Cómo funciona
+
+## Cómo funciona nuestro agente para gestionar Google Ads, en cinco pasos.
+
+La configuración lleva una hora. Después, el agente trabaja cada día y solo te interrumpe para decidir.
+
+### Conecta tu cuenta de Google Ads
+
+Inicia sesión con Google y da acceso al agente a la cuenta que quieres que gestione. Presupuesto y facturación siguen en Google Ads.
+
+### Cuéntale tu negocio
+
+Comparte tu web, tu oferta, dónde vendes y qué es un buen resultado: llamadas, reservas, leads o ventas. El agente pregunta cuando algo no está claro.
+
+### Recibe una propuesta completa
+
+La Patrona prepara la estructura de campañas, palabras clave y concordancias, negativas, anuncios adaptables, presupuesto y ubicaciones, explicado en lenguaje claro.
+
+### Aprueba y publica
+
+Revisa la propuesta, pide cambios con un mensaje y aprueba. La campaña se lanza en tu propia cuenta, normalmente en una hora desde la conexión.
+
+### Vigilancia y optimización diaria
+
+El agente revisa términos de búsqueda, gasto, conversiones y anuncios cada día y te envía las siguientes mejoras para aprobar, con el motivo de cada una.
+
+Qué hace el agente
+
+## Todo lo que hace un gestor de Google Ads, cada día.
+
+Estas son las tareas que La Patrona te quita de encima, con tu aprobación en cada paso o ella sola.
+
+01
+
+### Investigación de palabras clave
+
+Encuentra las búsquedas de tus clientes, las agrupa por temas y elige concordancias acordes a tu presupuesto.
+
+02
+
+### Palabras clave negativas
+
+Revisa los términos de búsqueda y bloquea búsquedas irrelevantes que malgastan presupuesto.
+
+03
+
+### Textos y pruebas de anuncios
+
+Escribe títulos y descripciones con tu tono y en tu idioma, y rota variantes para aprender qué funciona.
+
+04
+
+### Presupuesto y pujas
+
+Mueve presupuesto hacia lo que convierte y recomienda cambios de estrategia de puja cuando los datos lo justifican.
+
+05
+
+### Revisión de conversiones
+
+Avisa si falta o falla el seguimiento de conversiones, porque optimizar depende de esa señal.
+
+06
+
+### Informes en lenguaje claro
+
+Explica qué pasó, qué cambió y qué recomienda, sin paneles que tengas que descifrar.
+
+Míralo en acción
+
+## Así es una aprobación.
+
+La Patrona analiza y redacta la recomendación. Tú decides con un toque, en la app, en ChatGPT o en Claude.
+
+La Patrona Agente de Google Ads · hoy, 09:12
+
+He revisado los términos de búsqueda de la semana pasada. Propuesta:
+
+- Añadir 14 palabras clave negativas de búsquedas de empleo y herramientas gratis
+- Mover 8 €/día de Marca a Servicios, donde el coste por lead es menor
+- Probar dos títulos nuevos que mencionan citas esta misma semana
+
+Aprobar Editar Rechazar
+
+Ejemplo ilustrativo. Las recomendaciones reales dependen de los datos de tu cuenta.
+
+Compara opciones
+
+## Agente IA de Google Ads vs. otras herramientas de IA vs. hacerlo tú.
+
+Tres formas de llevar Google Ads y lo que suponen en tiempo, coste y control.
+
+|  | ElevAgents | Otras herramientas de IA | Hacerlo tú |
+| --- | --- | --- | --- |
+| Coste mensual | 350 € fijos (agencias: bajo petición) | Varía según la herramienta | Sin cuota, pero cuesta tu tiempo |
+| Quién hace los cambios | La Patrona ejecuta, con tu aprobación en cada cambio o en piloto automático | Muchas sugieren cambios para que los apliques tú | Tú |
+| Canales | Google Ads, Meta Ads y ChatGPT Ads, una sola agente | A menudo un canal, o una herramienta por canal | Una plataforma cada vez |
+| Tiempo hasta publicar | Alrededor de una hora | Depende de la herramienta y la configuración | Depende de tu experiencia |
+| Vigilancia diaria | Cada día, también fines de semana | Alertas y paneles que revisas tú | Cuando tengas tiempo |
+| Historial de decisiones | Cada cambio registrado con su motivo | Varía según la herramienta | Tus propias notas |
+| Para agencias | Un plan a medida, con aprobaciones por cliente | Varía según la herramienta | No aplica |
+| Conocimientos necesarios | Ninguno, todo se explica claro | Varía según la herramienta | Muchos, Google Ads es complejo |
+| Permanencia | Cancela cuando quieras, devolución en 7 días | Varía según la herramienta | Ninguna |
+
+Tú decides
+
+## Automatización con un paso de aprobación claro.
+
+ElevAgents reduce el trabajo de gestionar anuncios sin quitarte las decisiones.
+
+- Tu presupuesto sigue en tu propia cuenta de Google Ads.
+- Revisas cada campaña antes de publicarla.
+- Cambios de presupuesto, palabras clave y textos llegan como propuestas.
+- Cada recomendación incluye su motivo.
+- La inversión publicitaria va aparte de la suscripción.
+- Desconecta cuando quieras, tus campañas se quedan en tu cuenta.
+
+Qué esperar
+
+## Resultados realistas, paso a paso.
+
+No prometemos cifras mágicas. Así evoluciona una cuenta típica cuando el agente trabaja en ella cada día.
+
+Primer día
+
+### Un lanzamiento limpio y revisado
+
+Una campaña estructurada con palabras clave relevantes, negativas y anuncios se publica tras tu aprobación.
+
+Primer mes
+
+### Menos desperdicio, datos más claros
+
+La limpieza semanal de términos elimina clics irrelevantes y se detectan fallos de seguimiento.
+
+Tercer mes
+
+### El presupuesto sigue a los resultados
+
+Con datos suficientes, el presupuesto se concentra en lo que trae llamadas, leads o ventas.
+
+Para quién
+
+## Pensado para equipos que necesitan Google Ads bien hecho.
+
+Un agente para gestionar Google Ads encaja con quien necesita ejecución constante sin contratar a nadie más.
+
+### Fundadores
+
+Pasa de la idea a una campaña revisada sin convertirte en especialista en Google Ads.
+
+### Negocios locales
+
+Consigue llamadas, reservas y consultas de gente que busca cerca, con control del gasto.
+
+### Ecommerce
+
+Prueba campañas y variantes de texto y coordina la búsqueda con Meta Ads.
+
+### Agencias de marketing
+
+Gestiona más clientes, con aprobaciones e informes para cada uno. [Ver plan para agencias](https://elevagents.com/es/ia-para-agencias/).
+
+### Equipos pequeños
+
+Mantén la optimización diaria mientras tu equipo se centra en estrategia y ventas.
+
+### Enterprise
+
+¿Inviertes más de 5.000 € al mes? [Enterprise](https://elevagents.com/enterprise/) añade configuración y soporte a medida.
+
+## Agente de IA para Google Ads: preguntas frecuentes
+
+¿Qué es un agente IA de Google Ads?
+
+Es un software que hace el trabajo práctico de Google Ads: investigar palabras clave, estructurar campañas, escribir títulos y descripciones, vigilar el gasto y recomendar cambios de pujas, presupuesto y segmentación. ElevAgents lo hace a diario con su agente de IA, La Patrona: con tu aprobación en cada cambio, o ella sola dentro de los permisos que tú definas.
+
+¿Cuánto tarda en estar activo?
+
+La mayoría de cuentas se conectan y reciben la primera propuesta de campaña en aproximadamente una hora. La campaña se publica en cuanto la revisas y la apruebas. Las cuentas con muchas campañas pueden necesitar algo más para la auditoría inicial.
+
+¿El agente cambia mis campañas sin preguntar?
+
+No. Lanzamientos, movimientos de presupuesto, palabras clave nuevas, negativas y textos llegan como propuestas. Solo si tú lo permites. Tú eliges en cada cuenta: La Patrona puede esperar tu aprobación, en la app o por mensaje, antes de publicar algo que afecte al gasto o a lo que ven tus clientes, o ejecutarlo ella sola dentro de los permisos que definas.
+
+¿En qué se diferencia ElevAgents de otras herramientas de IA para anuncios?
+
+Depende de lo que necesites. Una agencia aporta personas, talleres de estrategia y gestores de cuenta, normalmente por una cuota mensual o un porcentaje de la inversión. ElevAgents te da la ejecución, siempre activa, por un precio fijo de 350 € al mes, mientras tú mantienes las decisiones y la propiedad de la cuenta.
+
+¿Cuánto cuesta el agente de Google Ads?
+
+El plan Business cuesta 350 € al mes (IVA no incluido) por un negocio conectado. El precio para agencias se da bajo petición. Tu presupuesto publicitario es aparte y lo pagas directamente a Google. Hay garantía de devolución de 7 días y puedes cancelar cuando quieras.
+
+¿Sigo siendo dueño de mi cuenta de Google Ads?
+
+Sí. El agente trabaja dentro de tu cuenta de Google Ads. La cuenta, las campañas, los datos y la facturación siguen siendo tuyos y puedes desconectarlo en cualquier momento.
+
+¿Qué tipos de campañas puede gestionar?
+
+Trabaja con campañas de Búsqueda, con temas de palabras clave, concordancias, negativas y anuncios adaptables, y ayuda a planificar Performance Max y otros tipos según tu objetivo y los recursos que tengas.
+
+¿Puedo hablar con el agente desde ChatGPT o Claude?
+
+Sí. Además de la app de ElevAgents, puedes consultar tus campañas y aprobar cambios desde ChatGPT, Claude o Codex.
+
+¿También gestiona Meta Ads?
+
+Sí. La Patrona también lleva Facebook e Instagram, y coordina ambos canales para que el presupuesto siga a los resultados.
+
+¿Un agente IA garantiza más ventas?
+
+Ninguna herramienta puede garantizar resultados con honestidad; dependen de tu oferta, tu web, tu mercado y tu presupuesto. Lo que sí garantiza el agente es constancia: revisa tu cuenta cada día, elimina el desperdicio que encuentra y te trae el siguiente cambio para aprobar.
+
+Caso
+
+## Un grupo de restaurantes con cinco locales, a 40,56x de ROAS.
+
+En los últimos 30 días de la comparación, la cuenta registró 12.982 resultados con 2.808 € de inversión. Cliente anonimizado; los resultados son específicos de esta cuenta y no están garantizados.
+
+[Leer el caso del grupo de restaurantes (en inglés)](https://elevagents.com/cases/restaurant-group/)[Todos los casos](https://elevagents.com/cases/)
+
+## Pon un agente IA a gestionar tu Google Ads.
+
+Conecta tu cuenta, aprueba la primera campaña y deja que La Patrona haga el trabajo diario.
+
+[Comparar planes](https://elevagents.com/pricing/)[Reservar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+[Agente de Meta Ads](https://elevagents.com/es/agente-meta-ads/)[Gestión de anuncios con IA](https://elevagents.com/es/gestion-anuncios-ia/)[IA para agencias](https://elevagents.com/es/ia-para-agencias/)[Anuncios desde ChatGPT o Claude](https://elevagents.com/es/anuncios-chatgpt-claude/)[Ver la demo](https://elevagents.com/es/explore/)
+
+
+---
+
+# Agente de IA para Google Ads: cria e otimiza suas campanhas | ElevAgents
+
+> O agente de IA para Google Ads da Elevate cria, lança e otimiza suas campanhas 24/7. Pronto em cerca de uma hora, você aprova cada mudança. A partir de €350/mês.
+
+Source: https://elevagents.com/pt/agente-google-ads/
+
+La Patrona · Agente de IA para Google Ads
+
+# O agente de IA para Google Ads que gerencia suas campanhas. Você decide: aprova cada mudança ou deixa ela agir sozinha.
+
+La Patrona é a agente de IA da ElevAgents que cria suas campanhas de Google Ads, escreve os anúncios e acompanha o investimento dia e noite. Ela pode trazer cada mudança para você aprovar, ou executar sozinha dentro das permissões que você define.
+
+[Comece a partir de €350/mês](https://elevagents.com/pricing/)[Agendar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+IVA não incluído · garantia de reembolso de 7 dias · cancele quando quiser
+
+O que é
+
+## O que é um agente de IA para Google Ads?
+
+Gerenciar bem o Google Ads é um trabalho repetitivo e detalhado. É preciso escolher palavras-chave, adicionar negativas toda semana, escrever e testar anúncios, revisar termos de pesquisa, levar o orçamento para o que converte e detectar problemas antes que queimem dinheiro. A maioria das equipes pequenas faz isso nas horas vagas ou paga uma agência.
+
+Um agente de IA para Google Ads faz esse trabalho por você. Na ElevAgents ela se chama La Patrona. Ela se conecta à sua conta, aprende seu negócio, sua oferta e seu objetivo e trabalha na conta todos os dias. A diferença para outras ferramentas de automação é o controle: você decide quanto La Patrona faz sozinha. Cada lançamento, mudança de orçamento ou anúncio novo chega como uma recomendação clara que você pode aprovar, editar ou recusar.
+
+La Patrona mantém o plano geral entre os canais. Se você também anuncia no Facebook e Instagram, La Patrona cuida deles também (veja o [agente de Meta Ads](https://elevagents.com/pt/agente-meta-ads/)) para que os dois canais sigam o mesmo objetivo e orçamento.
+
+Como funciona
+
+## Como funciona nosso agente para gerenciar Google Ads, em cinco passos.
+
+A configuração leva cerca de uma hora. Depois, o agente trabalha todos os dias e só interrompe você para decidir.
+
+### Conecte sua conta do Google Ads
+
+Entre com o Google e dê à La Patrona acesso à conta que ela vai gerenciar. Orçamento e faturamento continuam no Google Ads.
+
+### Conte sobre seu negócio
+
+Compartilhe seu site, sua oferta, onde vende e o que é um bom resultado: ligações, agendamentos, leads ou vendas. O agente pergunta quando algo não está claro.
+
+### Receba uma proposta completa
+
+La Patrona prepara a estrutura das campanhas, palavras-chave e correspondências, negativas, anúncios responsivos, orçamento e locais, explicado em linguagem simples.
+
+### Aprove e publique
+
+Revise a proposta, peça ajustes por mensagem e aprove. A campanha vai ao ar na sua própria conta, normalmente em cerca de uma hora após conectar.
+
+### Acompanhamento e otimização diária
+
+O agente revisa termos de pesquisa, investimento, conversões e anúncios todos os dias e envia as próximas melhorias para aprovar, com o motivo de cada uma.
+
+O que o agente faz
+
+## Tudo o que um gestor de Google Ads faz, todos os dias.
+
+Estas são as tarefas que La Patrona tira das suas mãos, com sua aprovação em cada passo ou sozinha.
+
+01
+
+### Pesquisa de palavras-chave
+
+Encontra as buscas dos seus clientes, agrupa por temas e escolhe correspondências adequadas ao orçamento.
+
+02
+
+### Palavras-chave negativas
+
+Revisa os termos de pesquisa e bloqueia buscas irrelevantes que desperdiçam orçamento.
+
+03
+
+### Textos e testes de anúncios
+
+Escreve títulos e descrições no seu tom e idioma e alterna variações para aprender o que funciona.
+
+04
+
+### Orçamento e lances
+
+Leva o orçamento para o que converte e recomenda mudanças de estratégia de lances quando os dados justificam.
+
+05
+
+### Verificação de conversões
+
+Avisa se o acompanhamento de conversões falta ou falha, porque a otimização depende desse sinal.
+
+06
+
+### Relatórios em linguagem simples
+
+Explica o que aconteceu, o que mudou e o que recomenda, sem painéis difíceis de entender.
+
+Veja na prática
+
+## Assim é uma aprovação.
+
+La Patrona analisa e escreve a recomendação. Você decide com um toque, no app, no ChatGPT ou no Claude.
+
+La Patrona Agente de Google Ads · hoje, 09:12
+
+Revisei os termos de pesquisa da semana passada. Proposta:
+
+- Adicionar 14 palavras-chave negativas de buscas por emprego e ferramentas grátis
+- Mover €8/dia de Marca para Serviços, onde o custo por lead é menor
+- Testar dois títulos novos que mencionam agendamento na mesma semana
+
+Aprovar Editar Recusar
+
+Exemplo ilustrativo. As recomendações reais dependem dos dados da sua conta.
+
+Compare as opções
+
+## Agente de IA para Google Ads vs. outras ferramentas de IA vs. fazer você mesmo.
+
+Três formas de gerenciar Google Ads e o que cada uma significa em tempo, custo e controle.
+
+|  | ElevAgents | Outras ferramentas de IA | Fazer você mesmo |
+| --- | --- | --- | --- |
+| Custo mensal | €350 fixos (agências: sob consulta) | Varia conforme a ferramenta | Sem taxa, mas custa seu tempo |
+| Quem faz as mudanças | La Patrona executa, com sua aprovação em cada mudança ou no piloto automático | Muitas sugerem mudanças para você aplicar | Você |
+| Canais | Google Ads, Meta Ads e ChatGPT Ads, uma só agente | Muitas vezes um canal, ou uma ferramenta por canal | Uma plataforma por vez |
+| Tempo até ir ao ar | Cerca de uma hora | Depende da ferramenta e da configuração | Depende da sua experiência |
+| Acompanhamento diário | Todos os dias, inclusive fins de semana | Alertas e painéis que você confere | Quando houver tempo |
+| Histórico de decisões | Cada mudança registrada com o motivo | Varia conforme a ferramenta | Suas próprias anotações |
+| Para agências | Um plano personalizado, com aprovações por cliente | Varia conforme a ferramenta | Não se aplica |
+| Conhecimento necessário | Nenhum, tudo é explicado com clareza | Varia conforme a ferramenta | Muito, o Google Ads é complexo |
+| Contrato | Cancele quando quiser, reembolso em 7 dias | Varia conforme a ferramenta | Nenhum |
+
+Você decide
+
+## Automação com uma etapa de aprovação clara.
+
+A ElevAgents reduz o trabalho de gerenciar anúncios sem tirar as decisões de você.
+
+- Seu orçamento continua na sua própria conta do Google Ads.
+- Você revisa cada campanha antes do lançamento.
+- Mudanças de orçamento, palavras-chave e textos chegam como propostas.
+- Cada recomendação vem com o motivo.
+- O investimento em anúncios é separado da assinatura.
+- Desconecte quando quiser, suas campanhas ficam na sua conta.
+
+O que esperar
+
+## Resultados realistas, passo a passo.
+
+Não prometemos números mágicos. É assim que uma conta típica evolui quando o agente trabalha nela todos os dias.
+
+Primeiro dia
+
+### Um lançamento limpo e revisado
+
+Uma campanha estruturada com palavras-chave relevantes, negativas e anúncios vai ao ar após sua aprovação.
+
+Primeiro mês
+
+### Menos desperdício, dados mais claros
+
+A limpeza semanal de termos elimina cliques irrelevantes e falhas de acompanhamento são sinalizadas.
+
+Terceiro mês
+
+### O orçamento segue os resultados
+
+Com dados suficientes, o orçamento se concentra no que traz ligações, leads ou vendas.
+
+Para quem
+
+## Feito para equipes que precisam do Google Ads bem feito.
+
+Um agente para gerenciar Google Ads serve para quem precisa de execução constante sem contratar mais alguém.
+
+### Fundadores
+
+Vá da ideia a uma campanha revisada sem virar especialista em Google Ads.
+
+### Negócios locais
+
+Receba ligações, agendamentos e contatos de quem busca por perto, com controle do investimento.
+
+### Ecommerce
+
+Teste campanhas e variações de texto e coordene a pesquisa com o Meta Ads.
+
+### Agências de marketing
+
+Gerencie mais clientes, com aprovações e relatórios para cada um. [Ver plano para agências](https://elevagents.com/pt/ia-para-agencias/).
+
+### Equipes enxutas
+
+Mantenha a otimização diária enquanto a equipe foca em estratégia e vendas.
+
+### Enterprise
+
+Investe mais de €5.000 por mês? [Enterprise](https://elevagents.com/enterprise/) adiciona configuração e suporte sob medida.
+
+## Agente de IA para Google Ads: perguntas frequentes
+
+O que é um agente de IA para Google Ads?
+
+É um software que faz o trabalho prático do Google Ads: pesquisar palavras-chave, estruturar campanhas, escrever títulos e descrições, acompanhar o investimento e recomendar mudanças de lances, orçamento e segmentação. A ElevAgents faz isso todos os dias com sua agente de IA, La Patrona: com sua aprovação em cada mudança, ou sozinha dentro das permissões que você define.
+
+Quanto tempo leva para ir ao ar?
+
+A maioria das contas se conecta e recebe a primeira proposta de campanha em cerca de uma hora. A campanha vai ao ar assim que você revisa e aprova. Contas com muitas campanhas podem precisar de mais tempo para a auditoria inicial.
+
+O agente muda minhas campanhas sem perguntar?
+
+Não. Lançamentos, mudanças de orçamento, novas palavras-chave, negativas e textos chegam como propostas. No modo aprovação, nada que afete o investimento ou o que seus clientes veem vai ao ar sem sua aprovação, no app ou por mensagem; no piloto automático, La Patrona executa dentro dos limites que você define.
+
+Qual a diferença entre a ElevAgents e outras ferramentas de IA para anúncios?
+
+Muitas ferramentas de IA analisam as contas e sugerem mudanças para você aplicar. La Patrona também executa: cria, lança e altera campanhas, com sua aprovação em cada mudança ou no piloto automático, no Google Ads, Meta Ads e ChatGPT Ads, e registra o motivo de cada mudança. Agências usam ela para cuidar de mais contas de clientes; empresas, para cuidar das próprias.
+
+Quanto custa o agente de Google Ads?
+
+O plano Business custa €350 por mês (IVA não incluído) por negócio conectado. O preço para agências é feito sob consulta. O orçamento de anúncios é separado e pago diretamente ao Google. Há garantia de reembolso de 7 dias e você pode cancelar quando quiser.
+
+Continuo dono da minha conta do Google Ads?
+
+Sim. O agente trabalha dentro da sua conta do Google Ads. Conta, campanhas, dados e faturamento continuam seus, e você pode desconectar a qualquer momento.
+
+Que tipos de campanha ela gerencia?
+
+Trabalha com campanhas de Pesquisa, com temas de palavras-chave, correspondências, negativas e anúncios responsivos, e ajuda a planejar Performance Max e outros tipos conforme seu objetivo e seus recursos.
+
+Posso falar com o agente pelo ChatGPT ou Claude?
+
+Sim. Além do app da ElevAgents, você pode consultar suas campanhas e aprovar mudanças pelo ChatGPT, Claude ou Codex.
+
+Ela também gerencia Meta Ads?
+
+Sim. La Patrona também cuida de Facebook e Instagram, e coordena os dois canais para o orçamento seguir os resultados.
+
+Um agente de IA garante mais vendas?
+
+Nenhuma ferramenta pode garantir resultados com honestidade; eles dependem da sua oferta, site, mercado e orçamento. O que o agente garante é constância: revisa sua conta todos os dias, elimina o desperdício que encontra e traz a próxima mudança para você aprovar.
+
+Caso
+
+## Um grupo de restaurantes com cinco unidades, a 40,56x de ROAS.
+
+Nos últimos 30 dias da comparação, a conta registrou 12.982 resultados com €2.808 de investimento. Cliente anonimizado; os resultados são específicos desta conta e não são garantidos.
+
+[Ler o caso do grupo de restaurantes (em inglês)](https://elevagents.com/cases/restaurant-group/)[Todos os casos](https://elevagents.com/cases/)
+
+## Coloque um agente de IA para gerenciar seu Google Ads.
+
+Conecte sua conta, aprove a primeira campanha e deixe La Patrona cuidar do trabalho diário.
+
+[Comparar planos](https://elevagents.com/pricing/)[Agendar demo](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2lK3qOqilkWyy1ayJS7MS1LJmXaAESUOcX4qjp7MZ3jhHoeH0QVidbvoEQ75mukOQHjx9ohNOt)
+
+[Agente de Meta Ads](https://elevagents.com/pt/agente-meta-ads/)[Gestão de anúncios com IA](https://elevagents.com/pt/gestao-anuncios-ia/)[IA para agências](https://elevagents.com/pt/ia-para-agencias/)[Anúncios pelo ChatGPT ou Claude](https://elevagents.com/pt/anuncios-chatgpt-claude/)[Ver a demo](https://elevagents.com/pt/explore/)
