@@ -1,0 +1,22 @@
+name: Refresh approved public article mirror
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-editorial-mirror
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync-editorial.py
+      - run: |
+          git add distribution
+          git diff --cached --quiet && exit 0
+          git config user.name "Editorial Distribution"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh released editorial assets"
+          git push
