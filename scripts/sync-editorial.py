@@ -20,6 +20,9 @@ def save(channel, file, data):
 
 def sync(channel):
     manifest = fetch(channel, "manifest.json")
+    previous = ROOT / channel / "manifest.json.json"
+    if previous.is_file() and base64.b64decode(json.loads(previous.read_text())["body"]) == manifest:
+        return
     for item in json.loads(manifest):
         path = item["path"]
         prefix = "/blog/" if channel == "blog" else "/"
