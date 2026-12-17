@@ -53,3 +53,46 @@ for a in map(lambda x: F(x,100),(20,42,60,80)):
         contrasts=[(1-a)*p+a*q-(1-b)*r-b*s for (p,q),(r,s) in product(aw,bn)]
         assert extreme(contrasts)==0
     print('aggregate-constrained',float(a),float(100*low),float(100*high))
+
+# Appendix C sensitivity: balanced latent types, zero baseline in the
+# illustration, fixed response margins. Do not equate illustrative and grid worlds.
+total = 4*F('.2')
+words_total = total*F('1.15')/(1+F('1.15'))
+poet_total = total/4  # pi_Y=1/3, a conditional scenario
+def margin_rates(x):
+    return x, words_total-x, poet_total-x, total-words_total-poet_total+x
+def observations(x):
+    ap,aq,bp,bq=margin_rates(x)
+    return (ap,aq,bp,bq, F('.58')*ap+F('.42')*aq,
+            F('.26')*bp+F('.74')*bq, F('.43')*ap+F('.57')*aq,
+            F('.43')*bp+F('.57')*bq)
+labels=center+(F('.20'),F('.24'),F('.23'),F('.20'))
+lo,hi=F(0),F(1)
+for u,v,z in zip(observations(0),observations(1),labels):
+    m=v-u
+    if not m:
+        assert abs(u-z)<=radius
+        continue
+    l,r=sorted(((z-radius-u)/m,(z+radius-u)/m))
+    lo,hi=max(lo,l),min(hi,r)
+assert lo<=hi
+def interaction(x):
+    ap,aq,bp,bq=margin_rates(x)
+    return ap*bq/(bp*aq)
+print('admissible PA',float(lo),float(hi),'response interaction',float(interaction(lo)),float(interaction(hi)))
+for a in map(lambda x:F(x,100),(20,42,60,80)):
+    ends=sorted(boundary(a,margin_rates(x)) for x in (lo,hi))
+    print('margin-constrained',float(a),*(float(100*x) for x in ends))
+# Direct reconstruction of the unique 2x2 table for each specified cross-product
+# ratio. This inverts the same margins as C13-C16 and avoids the rho=1 singularity.
+for rho in (1,4):
+    left,right=0.,float(poet_total)
+    for _ in range(80):
+        mid=(left+right)/2
+        ap,aq,bp,bq=margin_rates(mid)
+        if ap*bq < rho*bp*aq:
+            left=mid
+        else:
+            right=mid
+    rates=margin_rates((left+right)/2)
+    print('WC1 grid response interaction',rho,'cell rates',*(round(float(x),6) for x in rates))
