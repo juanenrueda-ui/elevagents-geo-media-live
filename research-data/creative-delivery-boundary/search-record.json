@@ -286,6 +286,12 @@
     "sha256": "21e5aff4ae51e8ae982d31684b0e651352481e23d1f361e064a3748df40a9e11",
     "reason": "Working paper, not included in the four peer-reviewed studies.",
     "locators": "PDF p. 1 abstract and author affiliations; pp. 3, 8, 14 and appendix describe embedding features.",
-    "scope": "Authors compare Lift and A/B designs; their imbalance diagnostics include embeddings, not just advertiser-observable demographics. They report less imbalance for some configurations. This does not measure Figure 9b latent-type shares. Moakler, Zhang and Hill list Meta employment."
+    "scope": "Authors compare Lift and A/B designs; their imbalance diagnostics include embeddings, not just advertiser-observable demographics. They report less imbalance for some configurations. This does not measure Figure 9b latent-type shares. Moakler, Zhang and Hill list Meta employment. First page funding statement: Burtch works eight hours weekly for Meta; Moakler, Zhang and Hill are regular employees with Meta stock. Gordon reports an Amazon Scholar appointment unrelated to this paper."
+  },
+  "contextScreen": {
+    "doi": "10.1016/j.ijresmar.2024.12.004",
+    "discovery": "Reference-following from the excluded Burtch paper",
+    "venue": "International Journal of Research in Marketing 42(3), 886-903",
+    "inspection": "EUR Research Information Portal, publisher-layout version, PDF pp. 1-2. Review of 133 published platform studies, relevant to reporting and attribution. Included as challenge-literature context, not as an input to the Figure 9b calculation."
   }
 }
