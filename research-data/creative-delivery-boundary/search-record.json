@@ -278,5 +278,14 @@
         "title": "Microbial Quotients and Stoichiometric Imbalance Reflect Divergent Responses to Wetland Land-Use Conversion"
       }
     ]
+  },
+  "excludedFullTextCheck": {
+    "identifier": "arXiv:2508.21251",
+    "url": "https://arxiv.org/pdf/2508.21251",
+    "checkedAt": "2026-12-17T10:46:08.793980+00:00",
+    "sha256": "21e5aff4ae51e8ae982d31684b0e651352481e23d1f361e064a3748df40a9e11",
+    "reason": "Working paper, not included in the four peer-reviewed studies.",
+    "locators": "PDF p. 1 abstract and author affiliations; pp. 3, 8, 14 and appendix describe embedding features.",
+    "scope": "Authors compare Lift and A/B designs; their imbalance diagnostics include embeddings, not just advertiser-observable demographics. They report less imbalance for some configurations. This does not measure Figure 9b latent-type shares. Moakler, Zhang and Hill list Meta employment."
   }
 }
