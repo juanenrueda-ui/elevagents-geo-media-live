@@ -1,0 +1,132 @@
+{
+  "retrievedAt": "2026-12-17T08:58:49.821227+00:00",
+  "query": "https://api.crossref.org/works?rows=10&query.bibliographic=divergent%20delivery%20advertising%20creative%20randomized%20experiments",
+  "purpose": "Discovery supplement to a targeted sensitivity analysis. The first ten results do not define a systematic or exhaustive sample. Papers also selected through references and targeted searches.",
+  "results": [
+    {
+      "doi": "10.2139/ssrn.3896024",
+      "title": "The A/B Test Deception: Divergent Delivery, Ad Response Heterogeneity, and Erroneous Inferences in Online Advertising Field Experiments"
+    },
+    {
+      "doi": "10.1177/00222429241275886",
+      "title": "Where A/B Testing Goes Wrong: How Divergent Delivery Affects What Online Experiments Cannot (and Can) Tell You About How Customers Respond to Advertising"
+    },
+    {
+      "doi": "10.2139/ssrn.5089991",
+      "title": "Targeting, Retargeting, and the Effectiveness of Search Engine Advertising: Evidence From Randomized Field Experiments"
+    },
+    {
+      "doi": "10.1080/02650487.2018.1480167",
+      "title": "The impact of creative media advertising on consumer responses: two field experiments"
+    },
+    {
+      "doi": "10.4135/9781036232191.n4",
+      "title": "The Creative Advertising Agency"
+    },
+    {
+      "doi": "10.4324/9781003263128-5",
+      "title": "Advertising X other creative sectors"
+    },
+    {
+      "doi": "10.1093/hebz/9780198835615.003.0018",
+      "title": "Creative Execution"
+    },
+    {
+      "doi": "10.1093/hebz/9780198835615.003.0017",
+      "title": "Creative Tactics"
+    },
+    {
+      "doi": "10.1002/jocb.73",
+      "title": "The Effects of Modafinil on Convergent and Divergent Thinking of Creativity: A Randomized Controlled Trial"
+    },
+    {
+      "doi": "10.15444/gmc2025.05.03.03",
+      "title": "DIVERGENT OR RELEVANT? HOW CREATIVE ADVERTISING INFLUENCES THE PERSUASIVE EFFECT OF AI-GENERATED ADS"
+    }
+  ],
+  "papers": [
+    {
+      "doi": "10.1177/00222429241275886",
+      "title": "Where A/B Testing Goes Wrong: How Divergent Delivery Affects What Online Experiments Cannot (and Can) Tell You About How Customers Respond to Advertising",
+      "venue": "Journal of Marketing",
+      "authors": "Braun, Schwartz",
+      "year": 2025,
+      "location": "Author accepted manuscript, 1 August 2024. PDF pp. 7, 13, 15, 27, 30 and 38.",
+      "url": "https://braunm.github.io/assets/documents/papers/BraunSchwartz2025_preprint.pdf",
+      "sha256": "21da8126777c21576049110a50677e4615c1ca1de1407bef52235d169c8060c6",
+      "checkedAt": "2026-12-17T08:55:27.780859Z",
+      "openAlexRetracted": false,
+      "crossrefRelations": {}
+    },
+    {
+      "doi": "10.1145/3359301",
+      "title": "Discrimination through Optimization",
+      "venue": "Proceedings of the ACM on Human-Computer Interaction",
+      "authors": "Ali, Sapiezynski, Bogen, Korolova, Mislove, Rieke",
+      "year": 2019,
+      "location": "Author-hosted CSCW paper. Budget and creative comparisons, and image reversal experiment.",
+      "url": "https://ccs.neu.edu/~mali/papers/facebook-delivery-cscw.pdf",
+      "sha256": "307ad8183af04e4f3bbc541d51df76096030f4ff3b853ce390c113285ba91570",
+      "checkedAt": "2026-12-17T08:55:27.780859Z",
+      "openAlexRetracted": false,
+      "crossrefRelations": {}
+    },
+    {
+      "doi": "10.1509/jmr.15.0297",
+      "title": "Ghost Ads: Improving the Economics of Measuring Online Ad Effectiveness",
+      "venue": "Journal of Marketing Research",
+      "authors": "Johnson, Lewis, Nubbemeyer",
+      "year": 2017,
+      "location": "February 2016 conference manuscript of the work subsequently published in JMR. Section 3, ghost ad methodology. Only the design is compared.",
+      "url": "https://conference.nber.org/confer/2016/EoDs16/Johnson_Lewis_Nubbemeyer.pdf",
+      "sha256": "fa483189f7c08b2007cc10690a2f47963359b091c8d4b7fdcb5f132cf2b70800",
+      "checkedAt": "2026-12-17T08:55:27.780859Z",
+      "openAlexRetracted": false,
+      "crossrefRelations": {}
+    },
+    {
+      "doi": "10.1287/mksc.2018.1135",
+      "title": "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook",
+      "venue": "Marketing Science",
+      "authors": "Gordon, Zettelmeyer, Bhargava, Chapsky",
+      "year": 2019,
+      "location": "Author-hosted manuscript. Abstract and introduction, comparison of observational and randomized estimates.",
+      "url": "https://www.kellogg.northwestern.edu/faculty/gordon_b/files/fb_comparison.pdf",
+      "sha256": "f1844925865cb4f3a01e25d08c7b6395c3b758ac495da7abfe2d585f3f15879f",
+      "checkedAt": "2026-12-17T08:55:27.780859Z",
+      "openAlexRetracted": false,
+      "crossrefRelations": {}
+    },
+    {
+      "doi": "10.1093/qje/qjv023",
+      "title": "The Unfavorable Economics of Measuring the Returns to Advertising\n*",
+      "venue": "The Quarterly Journal of Economics",
+      "authors": "Lewis, Rao",
+      "year": 2015,
+      "location": "Typeset QJE paper, p. 1941, summary of interval widths across advertiser experiments.",
+      "url": "https://gwern.net/doc/economics/advertising/2015-lewis.pdf",
+      "sha256": "ad213a33cc0fe101dc8576db3f3274da2babf759719d4e6b20b6dc42fd67665f",
+      "checkedAt": "2026-12-17T08:55:27.780859Z",
+      "openAlexRetracted": false,
+      "crossrefRelations": {}
+    },
+    {
+      "doi": "10.3982/ECTA17674",
+      "title": "TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands",
+      "venue": "Econometrica",
+      "authors": "Shapiro, Hitsch, Tuchman",
+      "year": 2021,
+      "location": "January 2021 author manuscript, abstract and introduction. Television advertising and variation across brands.",
+      "url": "https://economics.sas.upenn.edu/system/files/2021-02/Ad-Effects-Generalizable-Robust-Revision-3-Jan-29.pdf",
+      "sha256": "876cf3a1b4112aca8509ffff4986550b133f615405320fd880f3bde9ce183e1c",
+      "checkedAt": "2026-12-17T08:55:27.780859Z",
+      "openAlexRetracted": false,
+      "crossrefRelations": {}
+    }
+  ],
+  "exclusions": [
+    "Burtch et al., arXiv:2508.21251, working-paper version outside peer-reviewed evidence set",
+    "Johnson, Inferno: no accessible full copy inspected",
+    "Eckles et al. and Matz et al., PNAS letter and reply: correspondence excluded from synthesis."
+  ]
+}
