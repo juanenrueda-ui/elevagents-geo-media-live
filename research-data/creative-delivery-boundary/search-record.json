@@ -212,5 +212,71 @@
       "10.1093/qje/qjv023"
     ],
     "excludedFromCurrentAnalysis": "Ghost Ads was screened in the original five-paper register. The full copy inspected was a conference draft; the revised article excludes it. The original screening log is retained for provenance."
+  },
+  "recentReplicationSearch": {
+    "retrievedAt": "2026-12-17T10:41:38.767026+00:00",
+    "query": "https://api.crossref.org/works?query.bibliographic=divergent+delivery+creative+experiments+platform+imbalance+randomized+Meta+lift+replication&filter=from-pub-date%3A2024-01-01%2Cuntil-pub-date%3A2026-12-17%2Ctype%3Ajournal-article&rows=15",
+    "results": [
+      {
+        "doi": "10.3791/22320",
+        "title": "A Technique to Generate a Novel Delivery Platform for a Delayed Burst Release of Molecules"
+      },
+      {
+        "doi": "10.3791/22260",
+        "title": "A Technique to Generate a Novel Delivery Platform for a Delayed Burst Release of Molecules"
+      },
+      {
+        "doi": "10.3791/30965",
+        "title": "A Technique to Generate a Novel Delivery Platform for a Delayed Burst Release of Molecules"
+      },
+      {
+        "doi": "10.25258/ijddt.16.72s.185",
+        "title": "Marginal bone loss in short implants vs long implants with sinus lift in atrophic maxilla, A systematic review and Meta-analysis."
+      },
+      {
+        "doi": "10.3791/69106",
+        "title": "Artificial Intelligence Music Platform for Piano Majors Improves Learning and Reduces Anxiety: Randomized Study with Heart Rate Variability Cues"
+      },
+      {
+        "doi": "10.1002/jocb.1525",
+        "title": "Divergent Perception: Framing Creative Cognition Through the Lens of Sensory Flexibility"
+      },
+      {
+        "doi": "10.7759/cureus.103916",
+        "title": "First-in-Human Randomized Controlled Pilot Trial of a Maxillofacial Drug Delivery Platform for Low-Dose Systemic Delivery"
+      },
+      {
+        "doi": "10.1002/jocb.70063",
+        "title": "Measuring Divergent Thinking in Virtual Reality"
+      },
+      {
+        "doi": "10.1016/j.bpj.2023.11.534",
+        "title": "An efficient biochemistry platform to incorporate replication forks, DNA lesions and nucleosome arrays to single-molecule experiments"
+      },
+      {
+        "doi": "10.53032/tcl.2024.9.6.16",
+        "title": "Polyphonic Rhetoric in Organizational Change: Reconciling Divergent Voices in Risk Communication in Nepal"
+      },
+      {
+        "doi": "10.1016/j.cortex.2026.06.022",
+        "title": "The neural basis of creative thought: An activation likelihood estimation meta-analysis of 787 experiments"
+      },
+      {
+        "doi": "10.1063/10.0047535",
+        "title": "Airfish 8 gets a lift from wind tunnel experiments"
+      },
+      {
+        "doi": "10.7717/peerj.21062",
+        "title": "Birthing balls and peanut balls for labor pain, delivery duration, and mode of delivery: a meta-analysis of randomized controlled trials"
+      },
+      {
+        "doi": "10.1016/j.medj.2025.100959",
+        "title": "Divergent effect of diabetes on fibrosis response to semaglutide and resmetirom in noncirrhotic MASH: A meta-analysis of randomized trials"
+      },
+      {
+        "doi": "10.3390/microorganisms14081844",
+        "title": "Microbial Quotients and Stoichiometric Imbalance Reflect Divergent Responses to Wetland Land-Use Conversion"
+      }
+    ]
   }
 }
