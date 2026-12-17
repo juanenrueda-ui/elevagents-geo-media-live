@@ -5,43 +5,53 @@
   "results": [
     {
       "doi": "10.2139/ssrn.3896024",
-      "title": "The A/B Test Deception: Divergent Delivery, Ad Response Heterogeneity, and Erroneous Inferences in Online Advertising Field Experiments"
+      "title": "The A/B Test Deception: Divergent Delivery, Ad Response Heterogeneity, and Erroneous Inferences in Online Advertising Field Experiments",
+      "selection": "excluded: superseded manuscript of the included Braun and Schwartz article"
     },
     {
       "doi": "10.1177/00222429241275886",
-      "title": "Where A/B Testing Goes Wrong: How Divergent Delivery Affects What Online Experiments Cannot (and Can) Tell You About How Customers Respond to Advertising"
+      "title": "Where A/B Testing Goes Wrong: How Divergent Delivery Affects What Online Experiments Cannot (and Can) Tell You About How Customers Respond to Advertising",
+      "selection": "included"
     },
     {
       "doi": "10.2139/ssrn.5089991",
-      "title": "Targeting, Retargeting, and the Effectiveness of Search Engine Advertising: Evidence From Randomized Field Experiments"
+      "title": "Targeting, Retargeting, and the Effectiveness of Search Engine Advertising: Evidence From Randomized Field Experiments",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.1080/02650487.2018.1480167",
-      "title": "The impact of creative media advertising on consumer responses: two field experiments"
+      "title": "The impact of creative media advertising on consumer responses: two field experiments",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.4135/9781036232191.n4",
-      "title": "The Creative Advertising Agency"
+      "title": "The Creative Advertising Agency",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.4324/9781003263128-5",
-      "title": "Advertising X other creative sectors"
+      "title": "Advertising X other creative sectors",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.1093/hebz/9780198835615.003.0018",
-      "title": "Creative Execution"
+      "title": "Creative Execution",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.1093/hebz/9780198835615.003.0017",
-      "title": "Creative Tactics"
+      "title": "Creative Tactics",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.1002/jocb.73",
-      "title": "The Effects of Modafinil on Convergent and Divergent Thinking of Creativity: A Randomized Controlled Trial"
+      "title": "The Effects of Modafinil on Convergent and Divergent Thinking of Creativity: A Randomized Controlled Trial",
+      "selection": "not selected for this targeted comparison after title screening"
     },
     {
       "doi": "10.15444/gmc2025.05.03.03",
-      "title": "DIVERGENT OR RELEVANT? HOW CREATIVE ADVERTISING INFLUENCES THE PERSUASIVE EFFECT OF AI-GENERATED ADS"
+      "title": "DIVERGENT OR RELEVANT? HOW CREATIVE ADVERTISING INFLUENCES THE PERSUASIVE EFFECT OF AI-GENERATED ADS",
+      "selection": "not selected for this targeted comparison after title screening"
     }
   ],
   "papers": [
@@ -56,7 +66,8 @@
       "sha256": "21da8126777c21576049110a50677e4615c1ca1de1407bef52235d169c8060c6",
       "checkedAt": "2026-12-17T08:55:27.780859Z",
       "openAlexRetracted": false,
-      "crossrefRelations": {}
+      "crossrefRelations": {},
+      "included": true
     },
     {
       "doi": "10.1145/3359301",
@@ -69,7 +80,8 @@
       "sha256": "307ad8183af04e4f3bbc541d51df76096030f4ff3b853ce390c113285ba91570",
       "checkedAt": "2026-12-17T08:55:27.780859Z",
       "openAlexRetracted": false,
-      "crossrefRelations": {}
+      "crossrefRelations": {},
+      "included": true
     },
     {
       "doi": "10.1509/jmr.15.0297",
@@ -82,7 +94,8 @@
       "sha256": "fa483189f7c08b2007cc10690a2f47963359b091c8d4b7fdcb5f132cf2b70800",
       "checkedAt": "2026-12-17T08:55:27.780859Z",
       "openAlexRetracted": false,
-      "crossrefRelations": {}
+      "crossrefRelations": {},
+      "included": true
     },
     {
       "doi": "10.1287/mksc.2018.1135",
@@ -95,7 +108,8 @@
       "sha256": "f1844925865cb4f3a01e25d08c7b6395c3b758ac495da7abfe2d585f3f15879f",
       "checkedAt": "2026-12-17T08:55:27.780859Z",
       "openAlexRetracted": false,
-      "crossrefRelations": {}
+      "crossrefRelations": {},
+      "included": true
     },
     {
       "doi": "10.1093/qje/qjv023",
@@ -108,7 +122,8 @@
       "sha256": "ad213a33cc0fe101dc8576db3f3274da2babf759719d4e6b20b6dc42fd67665f",
       "checkedAt": "2026-12-17T08:55:27.780859Z",
       "openAlexRetracted": false,
-      "crossrefRelations": {}
+      "crossrefRelations": {},
+      "included": true
     },
     {
       "doi": "10.3982/ECTA17674",
@@ -121,12 +136,72 @@
       "sha256": "876cf3a1b4112aca8509ffff4986550b133f615405320fd880f3bde9ce183e1c",
       "checkedAt": "2026-12-17T08:55:27.780859Z",
       "openAlexRetracted": false,
-      "crossrefRelations": {}
+      "crossrefRelations": {},
+      "included": false
     }
   ],
   "exclusions": [
     "Burtch et al., arXiv:2508.21251, working-paper version outside peer-reviewed evidence set",
     "Johnson, Inferno: no accessible full copy inspected",
-    "Eckles et al. and Matz et al., PNAS letter and reply: correspondence excluded from synthesis."
-  ]
+    "Eckles et al. and Matz et al., PNAS letter and reply: correspondence excluded from synthesis.",
+    "Shapiro, Hitsch and Tuchman, 10.3982/ECTA17674: television brand response cannot establish the selection of recipients in a digital creative test.",
+    "10.2139/ssrn.3896024: predecessor to the included Journal of Marketing article."
+  ],
+  "challengeSearch": {
+    "retrievedAt": "2026-12-17T09:04:32.239526+00:00",
+    "query": "https://api.crossref.org/works?rows=10&query.bibliographic=Characterizing%20and%20minimizing%20divergent%20delivery%20in%20Meta%20advertising%20experiments",
+    "purpose": "Look for a journal record or alternative evidence under the working paper title. An incomplete index cannot establish absence of publication.",
+    "results": [
+      {
+        "doi": "10.2139/ssrn.3896024",
+        "title": "The A/B Test Deception: Divergent Delivery, Ad Response Heterogeneity, and Erroneous Inferences in Online Advertising Field Experiments",
+        "selection": "excluded: superseded manuscript of the included Braun and Schwartz article"
+      },
+      {
+        "doi": "10.1177/00222429241275886",
+        "title": "Where A/B Testing Goes Wrong: How Divergent Delivery Affects What Online Experiments Cannot (and Can) Tell You About How Customers Respond to Advertising",
+        "selection": "included"
+      },
+      {
+        "doi": "10.1080/00218499.1998.12466581",
+        "title": "Have Laboratory Experiments Become Detached from Advertiser Goals? A Meta-Analysis",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.1037/10733-006",
+        "title": "Experiments in advertising.",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.1007/978-1-4612-2236-1_25",
+        "title": "Surfaces minimizing integrals of divergent integrands",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.1080/00913367.2016.1185981",
+        "title": "The Effectiveness of Advertising: A Meta-Meta-Analysis of Advertising Inputs and Outcomes",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.1080/02650487.2003.11072856",
+        "title": "How divergent beliefs cause account team conflict",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.4324/9781315860084-41",
+        "title": "Minimizing Advertising Risks",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.1080/00218499.1978.12518986",
+        "title": "Advertising Experiments by Retailers",
+        "selection": "not selected for this targeted comparison after title screening"
+      },
+      {
+        "doi": "10.2307/3152042",
+        "title": "How T.V. Advertising Works: A Meta-Analysis of 389 Real World Split Cable T.V. Advertising Experiments",
+        "selection": "not selected for this targeted comparison after title screening"
+      }
+    ]
+  }
 }
