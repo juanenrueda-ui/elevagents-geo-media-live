@@ -203,5 +203,14 @@
         "selection": "not selected for this targeted comparison after title screening"
       }
     ]
+  },
+  "currentArticleSelection": {
+    "included": [
+      "10.1177/00222429241275886",
+      "10.1145/3359301",
+      "10.1287/mksc.2018.1135",
+      "10.1093/qje/qjv023"
+    ],
+    "excludedFromCurrentAnalysis": "Ghost Ads was screened in the original five-paper register. The full copy inspected was a conference draft; the revised article excludes it. The original screening log is retained for provenance."
   }
 }
