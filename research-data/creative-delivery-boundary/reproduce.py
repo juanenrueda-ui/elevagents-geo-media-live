@@ -25,3 +25,18 @@ if __name__ == '__main__':
             margin=worst_case(F(42,100),F(15,100),dp,dq,h)
             print('Poet gap, Quant gap, worst-case contrast',float(dp),float(dq),float(margin))
             assert margin==min(contrast(F(42,100),F(i,100),dp,dq,h) for i in range(27,58))
+
+# Secondary analysis of Braun and Schwartz, accepted manuscript, PDF p. 56.
+# (female impression share, female unique-user share), in published row order.
+from fractions import Fraction
+wa1 = [(549,484),(541,494),(557,504),(554,508),(590,529),(560,497),
+       (588,534),(592,530),(487,484),(476,464),(487,473),(482,474),
+       (659,570),(546,508)]
+def relative_frequency(i,u):
+    return i*(1-u)/(u*(1-i))
+for n,(i,u) in enumerate(wa1,1):
+    i,u = Fraction(i,1000),Fraction(u,1000)
+    h = Fraction(1,2000)
+    print(n,*(round(float(x),4) for x in (
+        relative_frequency(i,u),relative_frequency(i-h,u+h),
+        relative_frequency(i+h,u-h))))
